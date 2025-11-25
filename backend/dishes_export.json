@@ -1,0 +1,3773 @@
+[
+  {
+    "_id": "6920cff04741a3e436c6e296",
+    "id": "1",
+    "name": "Sushi Roll",
+    "description": "Fresh fish and rice wrapped in seaweed",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/05qv6y7l_image.png",
+    "cuisine": "Japanese",
+    "meal_type": "dinner",
+    "tags": [
+      "healthy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/sushi-roll",
+    "grocery_url": "https://example.com/grocery/sushi-roll",
+    "restaurant_url": "https://example.com/restaurants/sushi-roll",
+    "recipe": {
+      "ingredients": [
+        "Sushi rice",
+        "Nori sheets",
+        "Fish or vegetables",
+        "Rice vinegar",
+        "Soy sauce",
+        "Wasabi",
+        "Pickled ginger"
+      ],
+      "instructions": [
+        "Season cooked rice with rice vinegar",
+        "Place nori on bamboo mat",
+        "Spread rice on nori, leaving 1-inch border",
+        "Add fish or vegetables in a line",
+        "Roll tightly using mat",
+        "Slice into pieces and serve with soy sauce, wasabi, and ginger"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e297",
+    "id": "2",
+    "name": "California Roll",
+    "description": "Crab, avocado, and cucumber sushi roll",
+    "image_url": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&q=80",
+    "cuisine": "Japanese",
+    "meal_type": "dinner",
+    "tags": [
+      "popular"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "shellfish",
+      "gluten"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/california-roll",
+    "grocery_url": "https://example.com/grocery/california-roll",
+    "restaurant_url": "https://example.com/restaurants/california-roll",
+    "recipe": {
+      "ingredients": [
+        "Sushi rice",
+        "Nori",
+        "Imitation crab",
+        "Avocado",
+        "Cucumber",
+        "Sesame seeds",
+        "Rice vinegar"
+      ],
+      "instructions": [
+        "Spread rice on nori",
+        "Flip so nori is on top",
+        "Add crab, avocado, and cucumber in center",
+        "Roll tightly",
+        "Roll exterior in sesame seeds",
+        "Slice and serve with soy sauce and wasabi"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e298",
+    "id": "3",
+    "name": "Spicy Tuna Crunch Roll",
+    "description": "Tuna with spicy mayo wrapped in rice and seaweed",
+    "image_url": "https://images.unsplash.com/photo-1558985212-92c2ff0b56e7?w=800&q=80",
+    "cuisine": "Japanese",
+    "meal_type": "dinner",
+    "tags": [
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "eggs",
+      "gluten"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/spicy-tuna-roll",
+    "grocery_url": "https://example.com/grocery/spicy-tuna-roll",
+    "restaurant_url": "https://example.com/restaurants/spicy-tuna-roll",
+    "recipe": {
+      "ingredients": [
+        "Sushi rice",
+        "Nori",
+        "Fresh tuna",
+        "Sriracha mayo",
+        "Cucumber",
+        "Green onions",
+        "Sesame seeds"
+      ],
+      "instructions": [
+        "Mix diced tuna with sriracha mayo",
+        "Spread rice on nori",
+        "Add spicy tuna and cucumber",
+        "Roll tightly",
+        "Slice and top with green onions and sesame seeds",
+        "Serve with soy sauce and wasabi"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e299",
+    "id": "4",
+    "name": "Ramen",
+    "description": "Rich noodle soup with pork and soft-boiled egg",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/t1z2gdz9_image.png",
+    "cuisine": "Japanese",
+    "meal_type": "dinner",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "eggs",
+      "gluten"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/ramen",
+    "grocery_url": "https://example.com/grocery/ramen",
+    "restaurant_url": "https://example.com/restaurants/ramen",
+    "recipe": {
+      "ingredients": [
+        "Ramen noodles",
+        "Broth (chicken or pork)",
+        "Soft-boiled eggs",
+        "Pork belly or chicken",
+        "Green onions",
+        "Nori",
+        "Bamboo shoots"
+      ],
+      "instructions": [
+        "Prepare rich broth and simmer for hours",
+        "Cook noodles according to package",
+        "Slice pork and soft-boil eggs",
+        "Assemble: noodles in bowl, add hot broth",
+        "Top with pork, eggs, green onions, nori, and bamboo shoots",
+        "Serve immediately"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e29a",
+    "id": "5",
+    "name": "Chicken Teriyaki",
+    "description": "Grilled chicken glazed with teriyaki sauce",
+    "image_url": "https://img.spoonacular.com/recipes/638382-636x393.jpg",
+    "cuisine": "Japanese",
+    "meal_type": "dinner",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "soy"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/chicken-teriyaki",
+    "grocery_url": "https://example.com/grocery/chicken-teriyaki",
+    "restaurant_url": "https://example.com/restaurants/chicken-teriyaki",
+    "recipe": {
+      "ingredients": [
+        "4 chicken thighs",
+        "1/2 cup soy sauce",
+        "1/4 cup mirin",
+        "2 tbsp sugar",
+        "Ginger",
+        "Garlic",
+        "Sesame seeds",
+        "Green onions"
+      ],
+      "instructions": [
+        "Mix soy sauce, mirin, sugar, ginger, and garlic for teriyaki sauce",
+        "Marinate chicken 30 minutes",
+        "Pan-fry chicken until cooked through",
+        "Add sauce to pan and simmer until thickened and glazed",
+        "Garnish with sesame seeds and green onions",
+        "Serve with rice"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e29b",
+    "id": "6",
+    "name": "Gyoza",
+    "description": "Pan-fried Japanese dumplings",
+    "image_url": "https://img.spoonacular.com/recipes/648475-636x393.jpg",
+    "cuisine": "Japanese",
+    "meal_type": "snack",
+    "tags": [
+      "crispy"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/gyoza",
+    "grocery_url": "https://example.com/grocery/gyoza",
+    "restaurant_url": "https://example.com/restaurants/gyoza",
+    "recipe": {
+      "ingredients": [
+        "Gyoza wrappers",
+        "Ground pork",
+        "Cabbage",
+        "Garlic and ginger",
+        "Soy sauce",
+        "Sesame oil",
+        "Green onions"
+      ],
+      "instructions": [
+        "Mix pork, finely chopped cabbage, garlic, ginger, soy sauce, sesame oil",
+        "Place 1 tsp filling on wrapper, fold and pleat edges",
+        "Pan-fry gyoza bottom side until golden",
+        "Add water to pan, cover, and steam 5 minutes",
+        "Uncover and cook until water evaporates and bottoms crisp again",
+        "Serve with dipping sauce"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e29c",
+    "id": "7",
+    "name": "Edamame",
+    "description": "Steamed soybeans with sea salt",
+    "image_url": "https://plus.unsplash.com/premium_photo-1666318300348-a4d0226d81ad?w=800&q=80",
+    "cuisine": "Japanese",
+    "meal_type": "snack",
+    "tags": [
+      "healthy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "soy"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/edamame",
+    "grocery_url": "https://example.com/grocery/edamame",
+    "restaurant_url": "https://example.com/restaurants/edamame",
+    "recipe": {
+      "ingredients": [
+        "1 lb frozen edamame pods",
+        "Water",
+        "Coarse sea salt"
+      ],
+      "instructions": [
+        "Bring large pot of salted water to boil",
+        "Add frozen edamame",
+        "Cook 4-5 minutes",
+        "Drain well",
+        "Toss with coarse sea salt",
+        "Serve hot or cold"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e29d",
+    "id": "8",
+    "name": "Chicken Katsu",
+    "description": "Breaded fried chicken cutlet",
+    "image_url": "https://images.unsplash.com/photo-1677743540715-d4fe04852225?w=800&q=80",
+    "cuisine": "Japanese",
+    "meal_type": "dinner",
+    "tags": [
+      "crispy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/chicken-katsu",
+    "grocery_url": "https://example.com/grocery/chicken-katsu",
+    "restaurant_url": "https://example.com/restaurants/chicken-katsu",
+    "recipe": {
+      "ingredients": [
+        "4 chicken breasts",
+        "Flour",
+        "Eggs",
+        "Panko breadcrumbs",
+        "Tonkatsu sauce",
+        "Cabbage shredded",
+        "Rice"
+      ],
+      "instructions": [
+        "Pound chicken thin",
+        "Coat in flour, egg, then panko",
+        "Fry in 350\u00b0F oil until golden and cooked through",
+        "Slice into strips",
+        "Serve over rice with shredded cabbage and tonkatsu sauce"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e29e",
+    "id": "9",
+    "name": "Tempura Shrimp",
+    "description": "Lightly battered fried shrimp",
+    "image_url": "https://images.unsplash.com/photo-1673238110633-876516a993c9?w=800&q=80",
+    "cuisine": "Japanese",
+    "meal_type": "dinner",
+    "tags": [
+      "crispy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "shellfish",
+      "gluten"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/tempura-shrimp",
+    "grocery_url": "https://example.com/grocery/tempura-shrimp",
+    "restaurant_url": "https://example.com/restaurants/tempura-shrimp",
+    "recipe": {
+      "ingredients": [
+        "1 lb large shrimp",
+        "1 cup flour",
+        "1 egg",
+        "Ice cold water",
+        "Oil for frying",
+        "Tempura dipping sauce"
+      ],
+      "instructions": [
+        "Make batter: mix flour, egg, and ice water (keep lumpy)",
+        "Heat oil to 350\u00b0F (175\u00b0C)",
+        "Dip shrimp in batter",
+        "Fry 2-3 minutes until light golden",
+        "Drain on paper towels",
+        "Serve immediately with tempura sauce"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e29f",
+    "id": "10",
+    "name": "Miso Soup",
+    "description": "Traditional soup with tofu and seaweed",
+    "image_url": "https://images.unsplash.com/photo-1591224876006-be862c0f1d7a?w=800&q=80",
+    "cuisine": "Japanese",
+    "meal_type": "snack",
+    "tags": [
+      "healthy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "soy"
+    ],
+    "price_range": "$$$",
+    "recipe_url": "https://example.com/recipes/miso-soup",
+    "grocery_url": "https://example.com/grocery/miso-soup",
+    "restaurant_url": "https://example.com/restaurants/miso-soup",
+    "recipe": {
+      "ingredients": [
+        "4 cups dashi broth",
+        "3 tbsp miso paste",
+        "Tofu cubed",
+        "Wakame seaweed",
+        "Green onions"
+      ],
+      "instructions": [
+        "Heat dashi broth",
+        "Add tofu and wakame",
+        "Remove from heat",
+        "Dissolve miso paste in small amount of broth, then stir into soup",
+        "Garnish with green onions",
+        "Serve immediately (do not boil after adding miso)"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2a0",
+    "id": "11",
+    "name": "Butter Chicken",
+    "description": "Tender chicken in rich tomato cream sauce",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/xu4bdgew_image.png",
+    "cuisine": "Indian",
+    "meal_type": "dinner",
+    "tags": [
+      "creamy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/butter-chicken",
+    "grocery_url": "https://example.com/grocery/butter-chicken",
+    "restaurant_url": "https://example.com/restaurants/butter-chicken",
+    "recipe": {
+      "ingredients": [
+        "1 lb chicken",
+        "Yogurt",
+        "Tomato sauce",
+        "1/2 cup butter",
+        "1/2 cup cream",
+        "Garam masala",
+        "Ginger and garlic",
+        "Fenugreek leaves"
+      ],
+      "instructions": [
+        "Marinate chicken in yogurt and spices",
+        "Grill until cooked",
+        "Saut\u00e9 ginger and garlic in butter",
+        "Add tomato sauce and spices, simmer",
+        "Add cream and chicken",
+        "Simmer until thick, finish with butter and fenugreek",
+        "Serve with naan or rice"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2a1",
+    "id": "12",
+    "name": "Chicken Tikka Masala",
+    "description": "Grilled chicken in spiced curry sauce",
+    "image_url": "https://img.spoonacular.com/recipes/641908-636x393.jpg",
+    "cuisine": "Indian",
+    "meal_type": "dinner",
+    "tags": [
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/chicken-tikka-masala",
+    "grocery_url": "https://example.com/grocery/chicken-tikka-masala",
+    "restaurant_url": "https://example.com/restaurants/chicken-tikka-masala",
+    "recipe": {
+      "ingredients": [
+        "1 lb chicken cubed",
+        "Yogurt",
+        "Tikka masala spices",
+        "Tomato sauce",
+        "Cream",
+        "Butter",
+        "Garlic and ginger",
+        "Cilantro"
+      ],
+      "instructions": [
+        "Marinate chicken in yogurt and half the spices for 2 hours",
+        "Grill or broil chicken until charred",
+        "Make sauce: saut\u00e9 garlic, ginger, and remaining spices in butter",
+        "Add tomato sauce and simmer",
+        "Stir in cream and chicken",
+        "Simmer 10 minutes, garnish with cilantro, serve with naan"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2a2",
+    "id": "13",
+    "name": "Garlic Naan",
+    "description": "Tandoor-baked flatbread with garlic",
+    "image_url": "https://img.spoonacular.com/recipes/652026-636x393.jpg",
+    "cuisine": "Indian",
+    "meal_type": "snack",
+    "tags": [
+      "vegetarian"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/garlic-naan",
+    "grocery_url": "https://example.com/grocery/garlic-naan",
+    "restaurant_url": "https://example.com/restaurants/garlic-naan",
+    "recipe": {
+      "ingredients": [
+        "2 cups flour",
+        "Yogurt",
+        "Yeast",
+        "Sugar",
+        "Salt",
+        "Garlic minced",
+        "Butter",
+        "Cilantro"
+      ],
+      "instructions": [
+        "Mix flour, yogurt, yeast, sugar, salt; knead into dough",
+        "Let rise 1 hour",
+        "Divide and roll into ovals",
+        "Brush with garlic butter",
+        "Cook in very hot cast iron or grill 2 minutes per side",
+        "Brush with more garlic butter and cilantro"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2a3",
+    "id": "14",
+    "name": "Chicken Biryani",
+    "description": "Fragrant basmati rice with spiced chicken",
+    "image_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80",
+    "cuisine": "Indian",
+    "meal_type": "dinner",
+    "tags": [
+      "aromatic"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/chicken-biryani",
+    "grocery_url": "https://example.com/grocery/chicken-biryani",
+    "restaurant_url": "https://example.com/restaurants/chicken-biryani",
+    "recipe": {
+      "ingredients": [
+        "Basmati rice",
+        "1 lb chicken",
+        "Yogurt",
+        "Biryani spices",
+        "Onions",
+        "Tomatoes",
+        "Mint and cilantro",
+        "Saffron",
+        "Ghee"
+      ],
+      "instructions": [
+        "Marinate chicken in yogurt and spices",
+        "Parboil rice with whole spices",
+        "Cook chicken with onions and tomatoes",
+        "Layer rice and chicken in pot",
+        "Top with saffron milk, mint, and cilantro",
+        "Cover and cook on low heat 20 minutes",
+        "Fluff and serve"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2a4",
+    "id": "15",
+    "name": "Samosa",
+    "description": "Crispy fried pastry with spiced potatoes",
+    "image_url": "https://plus.unsplash.com/premium_photo-1695297516676-04a259917c03?w=800&q=80",
+    "cuisine": "Indian",
+    "meal_type": "snack",
+    "tags": [
+      "vegetarian"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/samosa",
+    "grocery_url": "https://example.com/grocery/samosa",
+    "restaurant_url": "https://example.com/restaurants/samosa",
+    "recipe": {
+      "ingredients": [
+        "Samosa wrappers or dough",
+        "Potatoes",
+        "Peas",
+        "Onions",
+        "Cumin",
+        "Garam masala",
+        "Ginger",
+        "Chili",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "Boil and mash potatoes",
+        "Saut\u00e9 onions, add spices, potatoes, and peas",
+        "Let filling cool",
+        "Fill wrappers and seal into triangles",
+        "Deep fry at 350\u00b0F until golden brown",
+        "Serve hot with chutney"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2a5",
+    "id": "16",
+    "name": "Palak Paneer",
+    "description": "Spinach curry with Indian cottage cheese",
+    "image_url": "https://img.spoonacular.com/recipes/650484-636x393.jpg",
+    "cuisine": "Indian",
+    "meal_type": "dinner",
+    "tags": [
+      "vegetarian"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/palak-paneer",
+    "grocery_url": "https://example.com/grocery/palak-paneer",
+    "restaurant_url": "https://example.com/restaurants/palak-paneer",
+    "recipe": {
+      "ingredients": [
+        "1 lb spinach",
+        "8 oz paneer cubed",
+        "Onions",
+        "Tomatoes",
+        "Cream",
+        "Garam masala",
+        "Ginger and garlic"
+      ],
+      "instructions": [
+        "Blanch spinach and blend into puree",
+        "Pan-fry paneer cubes until golden",
+        "Saut\u00e9 onions, ginger, garlic until soft",
+        "Add tomatoes and spices",
+        "Add spinach puree and simmer",
+        "Stir in cream and paneer",
+        "Serve with naan or rice"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2a6",
+    "id": "17",
+    "name": "Chana Masala",
+    "description": "Spiced chickpea curry",
+    "image_url": "https://img.spoonacular.com/recipes/1096306-636x393.jpg",
+    "cuisine": "Indian",
+    "meal_type": "dinner",
+    "tags": [
+      "vegetarian"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/chana-masala",
+    "grocery_url": "https://example.com/grocery/chana-masala",
+    "restaurant_url": "https://example.com/restaurants/chana-masala",
+    "recipe": {
+      "ingredients": [
+        "2 cans chickpeas",
+        "Onions",
+        "Tomatoes",
+        "Ginger and garlic",
+        "Garam masala",
+        "Coriander",
+        "Cumin",
+        "Turmeric",
+        "Cilantro"
+      ],
+      "instructions": [
+        "Saut\u00e9 onions until golden",
+        "Add ginger, garlic, and spices",
+        "Add tomatoes and cook until soft",
+        "Add chickpeas with liquid",
+        "Simmer 15 minutes",
+        "Mash some chickpeas for thickness",
+        "Garnish with cilantro, serve with rice or naan"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2a7",
+    "id": "18",
+    "name": "Malai Kofta",
+    "description": "Vegetable dumplings in creamy curry",
+    "image_url": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800&q=80",
+    "cuisine": "Indian",
+    "meal_type": "dinner",
+    "tags": [
+      "vegetarian"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/malai-kofta",
+    "grocery_url": "https://example.com/grocery/malai-kofta",
+    "restaurant_url": "https://example.com/restaurants/malai-kofta",
+    "recipe": {
+      "ingredients": [
+        "Potatoes",
+        "Paneer",
+        "Cashews",
+        "Raisins",
+        "Tomato sauce",
+        "Cream",
+        "Onions",
+        "Spices",
+        "Cilantro"
+      ],
+      "instructions": [
+        "Mix mashed potatoes with paneer, form balls with cashew-raisin filling",
+        "Deep fry koftas until golden",
+        "Make gravy: blend onions and tomatoes, cook with spices",
+        "Add cream and simmer",
+        "Add koftas just before serving",
+        "Garnish with cilantro"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2aa",
+    "id": "21",
+    "name": "Tacos",
+    "description": "Seasoned meat in soft or crispy tortillas",
+    "image_url": "https://plus.unsplash.com/premium_photo-1661730329741-b3bf77019b39?w=800&q=80",
+    "cuisine": "Mexican",
+    "meal_type": "dinner",
+    "tags": [
+      "classic"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/tacos",
+    "grocery_url": "https://example.com/grocery/tacos",
+    "restaurant_url": "https://example.com/restaurants/tacos",
+    "recipe": {
+      "ingredients": [
+        "1 lb ground beef or chicken",
+        "Taco seasoning",
+        "Corn or flour tortillas",
+        "Shredded lettuce",
+        "Diced tomatoes",
+        "Cheese",
+        "Sour cream",
+        "Salsa"
+      ],
+      "instructions": [
+        "Cook meat with taco seasoning until browned",
+        "Warm tortillas in dry skillet or microwave",
+        "Fill tortillas with meat",
+        "Top with lettuce, tomatoes, cheese, sour cream, and salsa",
+        "Serve immediately with lime wedges"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2ab",
+    "id": "22",
+    "name": "Quesadilla",
+    "description": "Grilled tortilla with melted cheese",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/jqv3taie_image.png",
+    "cuisine": "Mexican",
+    "meal_type": "lunch",
+    "tags": [
+      "quick"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/quesadilla",
+    "grocery_url": "https://example.com/grocery/quesadilla",
+    "restaurant_url": "https://example.com/restaurants/quesadilla",
+    "recipe": {
+      "ingredients": [
+        "4 large flour tortillas (burrito size)",
+        "2 cups shredded cheese (Mexican blend, cheddar, or monterey jack)",
+        "1 cup cooked, shredded chicken (optional)",
+        "1/2 cup diced bell peppers",
+        "1/4 cup diced red onion",
+        "1/4 cup black beans, drained",
+        "2 tablespoons butter",
+        "1 jalape\u00f1o, thinly sliced (optional)",
+        "For serving: salsa, sour cream, guacamole"
+      ],
+      "instructions": [
+        "If using raw vegetables, saut\u00e9 bell peppers and onions in a bit of oil until softened, about 3 minutes",
+        "Heat a large skillet or griddle over medium heat",
+        "Add 1/2 tablespoon butter and let melt",
+        "Place one tortilla in the skillet",
+        "Sprinkle 1/2 cup cheese over half of the tortilla",
+        "Add 1/4 of the chicken (if using), vegetables, black beans, and jalape\u00f1o",
+        "Top with another 1/2 cup cheese",
+        "Fold tortilla in half, pressing gently with spatula",
+        "Cook 2-3 minutes until bottom is golden brown and crispy",
+        "Carefully flip and cook another 2-3 minutes until cheese is fully melted",
+        "Remove to cutting board and let rest 1 minute",
+        "Cut into 3-4 wedges using a pizza cutter or sharp knife",
+        "Repeat with remaining tortillas",
+        "Serve hot with salsa, sour cream, and guacamole for dipping"
+      ],
+      "prep_time": "10 minutes",
+      "cook_time": "15 minutes",
+      "servings": "4",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2ac",
+    "id": "23",
+    "name": "Chips and Salsa",
+    "description": "Crispy tortilla chips served with fresh salsa",
+    "image_url": "https://images.unsplash.com/photo-1734027899096-291063588ab3?w=800&q=80",
+    "cuisine": "Mexican",
+    "meal_type": "snack",
+    "tags": [
+      "vegetarian"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/guacamole-&-chips",
+    "grocery_url": "https://example.com/grocery/guacamole-&-chips",
+    "restaurant_url": "https://example.com/restaurants/guacamole-&-chips",
+    "recipe": {
+      "ingredients": [
+        "Tortilla chips",
+        "4 tomatoes diced",
+        "1/2 onion diced",
+        "2 jalape\u00f1os",
+        "Cilantro",
+        "Lime juice",
+        "Salt"
+      ],
+      "instructions": [
+        "Dice tomatoes, onion, and jalape\u00f1os",
+        "Chop cilantro",
+        "Mix all ingredients in bowl",
+        "Add lime juice and salt to taste",
+        "Let sit 15 minutes for flavors to blend",
+        "Serve with tortilla chips"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2ad",
+    "id": "24",
+    "name": "Chicken Burrito",
+    "description": "Large flour tortilla stuffed with chicken and beans",
+    "image_url": "https://img.spoonacular.com/recipes/637999-636x393.jpg",
+    "cuisine": "Mexican",
+    "meal_type": "lunch",
+    "tags": [
+      "filling"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/chicken-burrito",
+    "grocery_url": "https://example.com/grocery/chicken-burrito",
+    "restaurant_url": "https://example.com/restaurants/chicken-burrito",
+    "recipe": {
+      "ingredients": [
+        "Large flour tortillas",
+        "1 lb cooked chicken",
+        "1 cup rice",
+        "1 cup black beans",
+        "Cheese",
+        "Lettuce",
+        "Salsa",
+        "Sour cream"
+      ],
+      "instructions": [
+        "Warm tortillas on griddle",
+        "Layer rice, beans, chicken, cheese, and lettuce",
+        "Add salsa and sour cream",
+        "Fold sides in, then roll from bottom",
+        "Serve immediately or wrap in foil"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2ae",
+    "id": "25",
+    "name": "Carne Asada Burrito",
+    "description": "Grilled marinated beef steak",
+    "image_url": "https://img.spoonacular.com/recipes/637133-636x393.jpg",
+    "cuisine": "Mexican",
+    "meal_type": "dinner",
+    "tags": [
+      "grilled"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/carne-asada",
+    "grocery_url": "https://example.com/grocery/carne-asada",
+    "restaurant_url": "https://example.com/restaurants/carne-asada",
+    "recipe": {
+      "ingredients": [
+        "2 lbs flank steak",
+        "1/4 cup lime juice",
+        "1/4 cup orange juice",
+        "4 garlic cloves",
+        "Cilantro",
+        "Cumin",
+        "Chili powder",
+        "Salt"
+      ],
+      "instructions": [
+        "Mix lime juice, orange juice, garlic, cilantro, and spices for marinade",
+        "Marinate steak 2-4 hours",
+        "Preheat grill to high heat",
+        "Grill steak 5-7 minutes per side for medium-rare",
+        "Let rest 10 minutes, slice thin against grain",
+        "Serve in tacos or with rice and beans"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2af",
+    "id": "26",
+    "name": "Nachos",
+    "description": "Tortilla chips with cheese, meat, and toppings",
+    "image_url": "https://images.unsplash.com/photo-1464219222984-216ebffaaf85?w=800&q=80",
+    "cuisine": "Mexican",
+    "meal_type": "snack",
+    "tags": [
+      "shareable"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/nachos",
+    "grocery_url": "https://example.com/grocery/nachos",
+    "restaurant_url": "https://example.com/restaurants/nachos",
+    "recipe": {
+      "ingredients": [
+        "Tortilla chips",
+        "2 cups shredded cheese",
+        "1 cup beans",
+        "Jalape\u00f1os",
+        "Sour cream",
+        "Guacamole",
+        "Salsa",
+        "Optional: meat"
+      ],
+      "instructions": [
+        "Preheat oven to 350\u00b0F (175\u00b0C)",
+        "Spread chips on baking sheet",
+        "Top with beans, cheese, and jalape\u00f1os",
+        "Bake 5-7 minutes until cheese melts",
+        "Top with sour cream, guacamole, and salsa",
+        "Serve immediately"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b0",
+    "id": "27",
+    "name": "Enchiladas",
+    "description": "Rolled tortillas with sauce and melted cheese",
+    "image_url": "https://plus.unsplash.com/premium_photo-1673018249121-b7618b433466?w=800&q=80",
+    "cuisine": "Mexican",
+    "meal_type": "dinner",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/enchiladas",
+    "grocery_url": "https://example.com/grocery/enchiladas",
+    "restaurant_url": "https://example.com/restaurants/enchiladas",
+    "recipe": {
+      "ingredients": [
+        "8 corn tortillas",
+        "2 cups shredded chicken",
+        "2 cups enchilada sauce",
+        "2 cups cheese",
+        "Onions",
+        "Cilantro",
+        "Sour cream"
+      ],
+      "instructions": [
+        "Preheat oven to 375\u00b0F (190\u00b0C)",
+        "Dip tortillas in enchilada sauce to soften",
+        "Fill with chicken and cheese, roll up",
+        "Place seam-side down in baking dish",
+        "Pour remaining sauce over top and sprinkle with cheese",
+        "Bake 20-25 minutes until bubbly",
+        "Garnish with onions, cilantro, and sour cream"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b1",
+    "id": "28",
+    "name": "Churros",
+    "description": "Fried dough pastry dusted with cinnamon sugar",
+    "image_url": "https://img.spoonacular.com/recipes/1095838-636x393.jpg",
+    "cuisine": "Mexican",
+    "meal_type": "dessert",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/churros",
+    "grocery_url": "https://example.com/grocery/churros",
+    "restaurant_url": "https://example.com/restaurants/churros",
+    "recipe": {
+      "ingredients": [
+        "1 cup water",
+        "2 tbsp sugar",
+        "1/2 tsp salt",
+        "2 tbsp oil",
+        "1 cup flour",
+        "Oil for frying",
+        "Cinnamon sugar"
+      ],
+      "instructions": [
+        "Bring water, sugar, salt, and oil to boil",
+        "Add flour all at once and stir vigorously until dough forms",
+        "Let cool slightly, then transfer to piping bag",
+        "Heat oil to 375\u00b0F (190\u00b0C)",
+        "Pipe dough into hot oil in long strips",
+        "Fry until golden, drain, and roll in cinnamon sugar"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b2",
+    "id": "29",
+    "name": "Fajitas",
+    "description": "Sizzling grilled meat with peppers and onions",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/k29m1y9f_image.png",
+    "cuisine": "Mexican",
+    "meal_type": "dinner",
+    "tags": [
+      "interactive"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/fajitas",
+    "grocery_url": "https://example.com/grocery/fajitas",
+    "restaurant_url": "https://example.com/restaurants/fajitas",
+    "recipe": {
+      "ingredients": [
+        "1 lb chicken or beef strips",
+        "2 bell peppers sliced",
+        "1 onion sliced",
+        "Fajita seasoning",
+        "Flour tortillas",
+        "Lime",
+        "Toppings of choice"
+      ],
+      "instructions": [
+        "Season meat with fajita seasoning",
+        "Heat oil in large skillet over high heat",
+        "Cook meat until browned, remove from pan",
+        "Saut\u00e9 peppers and onions until tender-crisp",
+        "Return meat to pan and toss together",
+        "Serve sizzling hot with warm tortillas, lime, and toppings"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b4",
+    "id": "31",
+    "name": "Cheeseburger",
+    "description": "Juicy beef patty with melted cheese",
+    "image_url": "https://img.spoonacular.com/recipes/635350-636x393.jpg",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "classic"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/cheeseburger",
+    "grocery_url": "https://example.com/grocery/cheeseburger",
+    "restaurant_url": "https://example.com/restaurants/cheeseburger",
+    "recipe": {
+      "ingredients": [
+        "1 lb ground beef",
+        "Salt and pepper",
+        "4 burger buns",
+        "4 slices cheese",
+        "Lettuce",
+        "Tomato",
+        "Onion",
+        "Pickles",
+        "Condiments"
+      ],
+      "instructions": [
+        "Form beef into 4 patties, season with salt and pepper",
+        "Heat grill or skillet over high heat",
+        "Cook patties 3-4 minutes per side for medium",
+        "Add cheese in last minute of cooking",
+        "Toast buns on grill",
+        "Assemble burgers with lettuce, tomato, onion, pickles, and condiments"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b5",
+    "id": "32",
+    "name": "Pepperoni Pizza",
+    "description": "Classic pizza with pepperoni and mozzarella",
+    "image_url": "https://plus.unsplash.com/premium_photo-1733259709671-9dbf22bf02cc?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "dinner",
+    "tags": [
+      "classic"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/pepperoni-pizza",
+    "grocery_url": "https://example.com/grocery/pepperoni-pizza",
+    "restaurant_url": "https://example.com/restaurants/pepperoni-pizza",
+    "recipe": {
+      "ingredients": [
+        "Pizza dough",
+        "1 cup pizza sauce",
+        "2 cups mozzarella cheese",
+        "Pepperoni slices",
+        "Italian herbs",
+        "Olive oil"
+      ],
+      "instructions": [
+        "Preheat oven to 475\u00b0F (245\u00b0C) with pizza stone if available",
+        "Roll out dough to desired thickness",
+        "Spread sauce evenly, leaving 1-inch border",
+        "Sprinkle cheese over sauce",
+        "Arrange pepperoni slices on top",
+        "Drizzle with olive oil and sprinkle herbs",
+        "Bake 12-15 minutes until crust is golden and cheese is bubbly"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b6",
+    "id": "33",
+    "name": "Buffalo Wings",
+    "description": "Spicy chicken wings with blue cheese dip",
+    "image_url": "https://images.unsplash.com/photo-1608039755401-742074f0548d?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "snack",
+    "tags": [
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/buffalo-wings",
+    "grocery_url": "https://example.com/grocery/buffalo-wings",
+    "restaurant_url": "https://example.com/restaurants/buffalo-wings",
+    "recipe": {
+      "ingredients": [
+        "2 lbs chicken wings",
+        "1/2 cup hot sauce",
+        "4 tbsp butter",
+        "Oil for frying",
+        "Blue cheese dressing",
+        "Celery sticks"
+      ],
+      "instructions": [
+        "Pat wings dry and season with salt",
+        "Fry wings in 375\u00b0F oil for 10-12 minutes until crispy",
+        "Melt butter and mix with hot sauce",
+        "Toss wings in sauce",
+        "Serve with blue cheese dressing and celery"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b7",
+    "id": "34",
+    "name": "Mac & Cheese",
+    "description": "Creamy macaroni in rich cheese sauce",
+    "image_url": "https://img.spoonacular.com/recipes/1697757-636x393.jpg",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/mac-&-cheese",
+    "grocery_url": "https://example.com/grocery/mac-&-cheese",
+    "restaurant_url": "https://example.com/restaurants/mac-&-cheese",
+    "recipe": {
+      "ingredients": [
+        "1 lb elbow macaroni",
+        "4 tbsp butter",
+        "1/4 cup flour",
+        "3 cups milk",
+        "4 cups shredded cheddar cheese",
+        "Salt and pepper"
+      ],
+      "instructions": [
+        "Cook macaroni according to package directions, drain",
+        "Melt butter in large pot, whisk in flour to make roux",
+        "Gradually add milk, whisking constantly until thickened",
+        "Remove from heat and stir in cheese until melted",
+        "Season with salt and pepper",
+        "Toss macaroni in cheese sauce and serve hot"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b8",
+    "id": "35",
+    "name": "Fried Chicken",
+    "description": "Crispy Southern-style fried chicken",
+    "image_url": "https://plus.unsplash.com/premium_photo-1683139916670-38113db90cb9?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "dinner",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/fried-chicken",
+    "grocery_url": "https://example.com/grocery/fried-chicken",
+    "restaurant_url": "https://example.com/restaurants/fried-chicken",
+    "recipe": {
+      "ingredients": [
+        "8 chicken pieces",
+        "2 cups buttermilk",
+        "2 cups flour",
+        "2 tsp paprika",
+        "1 tsp garlic powder",
+        "Salt and pepper",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "Soak chicken in buttermilk for 2-4 hours",
+        "Mix flour with paprika, garlic powder, salt, and pepper",
+        "Heat oil to 350\u00b0F (175\u00b0C)",
+        "Dredge chicken in seasoned flour",
+        "Fry pieces 12-15 minutes until golden and cooked through (165\u00b0F internal)",
+        "Drain on wire rack and let rest 5 minutes before serving"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2b9",
+    "id": "36",
+    "name": "Hot Dog",
+    "description": "Grilled sausage in a bun with condiments",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/9jd42tc3_image.png",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "quick"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/hot-dog",
+    "grocery_url": "https://example.com/grocery/hot-dog",
+    "restaurant_url": "https://example.com/restaurants/hot-dog",
+    "recipe": {
+      "ingredients": [
+        "4 hot dog sausages",
+        "4 hot dog buns",
+        "Ketchup",
+        "Mustard",
+        "Relish",
+        "Onions (optional)"
+      ],
+      "instructions": [
+        "Grill or boil hot dogs until heated through and slightly charred",
+        "Toast buns on grill or in oven",
+        "Place hot dogs in buns",
+        "Top with ketchup, mustard, relish, and onions as desired",
+        "Serve immediately"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2ba",
+    "id": "37",
+    "name": "BBQ Ribs",
+    "description": "Slow-cooked pork ribs with BBQ sauce",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/yn95ro1w_image.png",
+    "cuisine": "American",
+    "meal_type": "dinner",
+    "tags": [
+      "smoky"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/bbq-ribs",
+    "grocery_url": "https://example.com/grocery/bbq-ribs",
+    "restaurant_url": "https://example.com/restaurants/bbq-ribs",
+    "recipe": {
+      "ingredients": [
+        "2 racks baby back ribs",
+        "Dry rub spices",
+        "1 cup BBQ sauce",
+        "Apple cider vinegar"
+      ],
+      "instructions": [
+        "Remove membrane from back of ribs",
+        "Apply dry rub generously and let sit 1 hour",
+        "Preheat oven to 275\u00b0F (135\u00b0C)",
+        "Wrap ribs in foil with a splash of vinegar",
+        "Bake 2.5-3 hours until tender",
+        "Unwrap, brush with BBQ sauce, and broil 3-5 minutes until caramelized"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2bb",
+    "id": "38",
+    "name": "Pancakes",
+    "description": "Fluffy breakfast pancakes with maple syrup",
+    "image_url": "https://plus.unsplash.com/premium_photo-1663854478296-dd00b6257021?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/pancakes",
+    "grocery_url": "https://example.com/grocery/pancakes",
+    "restaurant_url": "https://example.com/restaurants/pancakes",
+    "recipe": {
+      "ingredients": [
+        "1 1/2 cups all-purpose flour",
+        "3 tbsp sugar",
+        "1 tbsp baking powder",
+        "1/2 tsp salt",
+        "1 1/4 cups milk",
+        "1 egg",
+        "3 tbsp melted butter",
+        "Butter and maple syrup for serving"
+      ],
+      "instructions": [
+        "Mix flour, sugar, baking powder, and salt in a bowl",
+        "Whisk together milk, egg, and melted butter",
+        "Combine wet and dry ingredients until just mixed (lumps are okay)",
+        "Heat a griddle over medium heat and lightly grease",
+        "Pour 1/4 cup batter for each pancake",
+        "Cook until bubbles form on surface, then flip and cook until golden",
+        "Serve hot with butter and maple syrup"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2bc",
+    "id": "39",
+    "name": "Apple Pie",
+    "description": "Classic American dessert with cinnamon apples",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/gkhksh32_image.png",
+    "cuisine": "American",
+    "meal_type": "dessert",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/apple-pie",
+    "grocery_url": "https://example.com/grocery/apple-pie",
+    "restaurant_url": "https://example.com/restaurants/apple-pie",
+    "recipe": {
+      "ingredients": [
+        "2 pie crusts",
+        "6 cups sliced apples",
+        "3/4 cup sugar",
+        "2 tbsp flour",
+        "1 tsp cinnamon",
+        "1/4 tsp nutmeg",
+        "2 tbsp butter",
+        "Egg wash"
+      ],
+      "instructions": [
+        "Preheat oven to 425\u00b0F (220\u00b0C)",
+        "Line pie dish with bottom crust",
+        "Mix apples, sugar, flour, cinnamon, and nutmeg",
+        "Pour filling into crust and dot with butter",
+        "Cover with top crust, crimp edges, and cut vents",
+        "Brush with egg wash",
+        "Bake 45-50 minutes until golden brown"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2bd",
+    "id": "40",
+    "name": "Grilled Cheese",
+    "description": "Melted cheese between toasted bread",
+    "image_url": "https://plus.unsplash.com/premium_photo-1739906794633-71adada97314?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/grilled-cheese",
+    "grocery_url": "https://example.com/grocery/grilled-cheese",
+    "restaurant_url": "https://example.com/restaurants/grilled-cheese",
+    "recipe": {
+      "ingredients": [
+        "4 slices bread",
+        "4 tbsp butter",
+        "4 slices cheese (cheddar or American)"
+      ],
+      "instructions": [
+        "Butter one side of each bread slice",
+        "Place cheese between bread slices, butter side out",
+        "Heat skillet over medium heat",
+        "Cook sandwich 3-4 minutes per side until golden and cheese is melted",
+        "Cut in half and serve hot"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2be",
+    "id": "41",
+    "name": "Pad Thai",
+    "description": "Stir-fried rice noodles with shrimp and peanuts",
+    "image_url": "https://images.unsplash.com/photo-1637806930600-37fa8892069d?w=800&q=80",
+    "cuisine": "Thai",
+    "meal_type": "dinner",
+    "tags": [
+      "classic"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "nuts",
+      "shellfish",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/pad-thai",
+    "grocery_url": "https://example.com/grocery/pad-thai",
+    "restaurant_url": "https://example.com/restaurants/pad-thai",
+    "recipe": {
+      "ingredients": [
+        "Rice noodles",
+        "Shrimp or chicken",
+        "Eggs",
+        "Bean sprouts",
+        "Peanuts",
+        "Lime",
+        "Fish sauce",
+        "Tamarind",
+        "Sugar",
+        "Green onions"
+      ],
+      "instructions": [
+        "Soak noodles in warm water until soft",
+        "Make sauce: mix fish sauce, tamarind, and sugar",
+        "Stir-fry protein, push aside, scramble eggs",
+        "Add noodles and sauce, toss",
+        "Add bean sprouts and peanuts",
+        "Serve with lime wedges and green onions"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2bf",
+    "id": "42",
+    "name": "Green Curry",
+    "description": "Spicy coconut curry with Thai basil",
+    "image_url": "https://img.spoonacular.com/recipes/646123-636x393.jpg",
+    "cuisine": "Thai",
+    "meal_type": "dinner",
+    "tags": [
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "nuts"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/green-curry",
+    "grocery_url": "https://example.com/grocery/green-curry",
+    "restaurant_url": "https://example.com/restaurants/green-curry",
+    "recipe": {
+      "ingredients": [
+        "Green curry paste",
+        "Coconut milk",
+        "Chicken or vegetables",
+        "Thai basil",
+        "Fish sauce",
+        "Sugar",
+        "Bamboo shoots",
+        "Bell peppers"
+      ],
+      "instructions": [
+        "Heat oil and fry curry paste until fragrant",
+        "Add coconut milk and bring to simmer",
+        "Add chicken and cook through",
+        "Add vegetables and cook until tender",
+        "Season with fish sauce and sugar",
+        "Stir in Thai basil, serve with rice"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2c1",
+    "id": "44",
+    "name": "Drunken Noodles",
+    "description": "Spicy stir-fried wide rice noodles with basil",
+    "image_url": "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=800&q=80",
+    "cuisine": "Thai",
+    "meal_type": "dinner",
+    "tags": [
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/drunken-noodles",
+    "grocery_url": "https://example.com/grocery/drunken-noodles",
+    "restaurant_url": "https://example.com/restaurants/drunken-noodles",
+    "recipe": {
+      "ingredients": [
+        "Wide rice noodles",
+        "Chicken or beef",
+        "Thai basil",
+        "Chili peppers",
+        "Soy sauce",
+        "Fish sauce",
+        "Sugar",
+        "Vegetables"
+      ],
+      "instructions": [
+        "Soak noodles until soft",
+        "Stir-fry protein until cooked",
+        "Add vegetables and chilies",
+        "Add noodles, soy sauce, fish sauce, sugar",
+        "Toss everything together over high heat",
+        "Stir in Thai basil, serve immediately"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2c3",
+    "id": "46",
+    "name": "Spring Rolls",
+    "description": "Fresh rice paper rolls with vegetables and shrimp",
+    "image_url": "https://img.spoonacular.com/recipes/642129-636x393.jpg",
+    "cuisine": "Thai",
+    "meal_type": "snack",
+    "tags": [
+      "healthy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "shellfish",
+      "gluten"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/spring-rolls",
+    "grocery_url": "https://example.com/grocery/spring-rolls",
+    "restaurant_url": "https://example.com/restaurants/spring-rolls",
+    "recipe": {
+      "ingredients": [
+        "Rice paper wrappers",
+        "Rice noodles",
+        "Lettuce",
+        "Herbs (mint, basil, cilantro)",
+        "Shrimp or pork",
+        "Peanut dipping sauce"
+      ],
+      "instructions": [
+        "Soak rice paper in warm water until pliable",
+        "Layer lettuce, herbs, noodles, and protein",
+        "Fold in sides and roll tightly",
+        "Serve fresh with peanut sauce",
+        "Do not fry (these are fresh rolls)"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2c4",
+    "id": "47",
+    "name": "Red Curry",
+    "description": "Rich coconut curry with red chili paste",
+    "image_url": "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&q=80",
+    "cuisine": "Thai",
+    "meal_type": "dinner",
+    "tags": [
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "nuts"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/red-curry",
+    "grocery_url": "https://example.com/grocery/red-curry",
+    "restaurant_url": "https://example.com/restaurants/red-curry",
+    "recipe": {
+      "ingredients": [
+        "Red curry paste",
+        "Coconut milk",
+        "Chicken or beef",
+        "Thai basil",
+        "Fish sauce",
+        "Sugar",
+        "Bell peppers",
+        "Bamboo shoots"
+      ],
+      "instructions": [
+        "Fry red curry paste in oil until fragrant",
+        "Add coconut milk and simmer",
+        "Add protein and cook",
+        "Add vegetables",
+        "Season with fish sauce and sugar",
+        "Finish with Thai basil, serve over rice"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2c5",
+    "id": "48",
+    "name": "Pineapple Fried Rice",
+    "description": "Fried rice served in a pineapple half",
+    "image_url": "https://images.unsplash.com/photo-1578160112054-954a67602b88?w=800&q=80",
+    "cuisine": "Thai",
+    "meal_type": "dinner",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/pineapple-fried-rice",
+    "grocery_url": "https://example.com/grocery/pineapple-fried-rice",
+    "restaurant_url": "https://example.com/restaurants/pineapple-fried-rice",
+    "recipe": {
+      "ingredients": [
+        "3 cups cooked rice",
+        "1 cup pineapple chunks",
+        "Shrimp or chicken",
+        "Cashews",
+        "Curry powder",
+        "Soy sauce",
+        "Eggs",
+        "Green onions"
+      ],
+      "instructions": [
+        "Scramble eggs and set aside",
+        "Stir-fry protein until cooked",
+        "Add rice, curry powder, and soy sauce",
+        "Toss in pineapple and cashews",
+        "Add eggs back in",
+        "Garnish with green onions and serve"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2c7",
+    "id": "50",
+    "name": "Chicken Satay",
+    "description": "Grilled chicken skewers with peanut sauce",
+    "image_url": "https://img.spoonacular.com/recipes/650677-636x393.jpg",
+    "cuisine": "Thai",
+    "meal_type": "snack",
+    "tags": [
+      "grilled"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "nuts"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/chicken-satay",
+    "grocery_url": "https://example.com/grocery/chicken-satay",
+    "restaurant_url": "https://example.com/restaurants/chicken-satay",
+    "recipe": {
+      "ingredients": [
+        "Chicken breast strips",
+        "Coconut milk",
+        "Curry powder",
+        "Turmeric",
+        "Skewers",
+        "Peanut sauce",
+        "Cucumber salad"
+      ],
+      "instructions": [
+        "Marinate chicken in coconut milk, curry powder, and turmeric",
+        "Thread onto skewers",
+        "Grill or broil 3-4 minutes per side",
+        "Serve with peanut sauce and cucumber salad"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2c8",
+    "id": "51",
+    "name": "Spaghetti Carbonara",
+    "description": "Creamy pasta with bacon and Parmesan",
+    "image_url": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&q=80",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "eggs",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/spaghetti-carbonara",
+    "grocery_url": "https://example.com/grocery/spaghetti-carbonara",
+    "restaurant_url": "https://example.com/restaurants/spaghetti-carbonara",
+    "recipe": {
+      "ingredients": [
+        "1 lb spaghetti",
+        "6 oz pancetta or bacon",
+        "4 egg yolks",
+        "1 cup parmesan cheese",
+        "Black pepper",
+        "Salt"
+      ],
+      "instructions": [
+        "Cook pasta according to package directions",
+        "Cook pancetta until crispy",
+        "Whisk egg yolks with parmesan and black pepper",
+        "Drain pasta, reserving 1 cup pasta water",
+        "Toss hot pasta with pancetta",
+        "Remove from heat and quickly stir in egg mixture, adding pasta water to create creamy sauce",
+        "Serve immediately with extra parmesan"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2c9",
+    "id": "52",
+    "name": "Margherita Pizza",
+    "description": "Classic pizza with tomato, mozzarella, and basil",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/hds0arb3_image.png",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "classic"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/margherita-pizza",
+    "grocery_url": "https://example.com/grocery/margherita-pizza",
+    "restaurant_url": "https://example.com/restaurants/margherita-pizza",
+    "recipe": {
+      "ingredients": [
+        "Pizza dough",
+        "1 cup crushed tomatoes",
+        "Fresh mozzarella",
+        "Fresh basil leaves",
+        "Olive oil",
+        "Salt"
+      ],
+      "instructions": [
+        "Preheat oven to 500\u00b0F (260\u00b0C) with pizza stone",
+        "Roll out dough and place on parchment",
+        "Spread tomatoes, leaving 1-inch border",
+        "Tear mozzarella and distribute on pizza",
+        "Drizzle with olive oil and sprinkle salt",
+        "Bake 10-12 minutes until crust is golden",
+        "Top with fresh basil before serving"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2ca",
+    "id": "53",
+    "name": "Fettuccine Alfredo",
+    "description": "Creamy pasta with Parmesan sauce",
+    "image_url": "https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=800&q=80",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "creamy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/fettuccine-alfredo",
+    "grocery_url": "https://example.com/grocery/fettuccine-alfredo",
+    "restaurant_url": "https://example.com/restaurants/fettuccine-alfredo",
+    "recipe": {
+      "ingredients": [
+        "1 lb fettuccine",
+        "1 cup heavy cream",
+        "1/2 cup butter",
+        "1 1/2 cups parmesan cheese",
+        "2 garlic cloves",
+        "Black pepper",
+        "Nutmeg"
+      ],
+      "instructions": [
+        "Cook pasta according to package directions",
+        "Melt butter in large pan with garlic",
+        "Add cream and bring to gentle simmer",
+        "Remove from heat and stir in parmesan until smooth",
+        "Toss pasta in sauce",
+        "Season with pepper and nutmeg, serve immediately"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2cb",
+    "id": "54",
+    "name": "Lasagna",
+    "description": "Layered pasta with meat sauce and cheese",
+    "image_url": "https://images.unsplash.com/photo-1709429790175-b02bb1b19207?w=800&q=80",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/lasagna",
+    "grocery_url": "https://example.com/grocery/lasagna",
+    "restaurant_url": "https://example.com/restaurants/lasagna",
+    "recipe": {
+      "ingredients": [
+        "Lasagna noodles",
+        "1 lb ground beef",
+        "Marinara sauce",
+        "Ricotta cheese",
+        "Mozzarella",
+        "Parmesan",
+        "Egg",
+        "Italian herbs"
+      ],
+      "instructions": [
+        "Brown beef and mix with marinara sauce",
+        "Mix ricotta with egg, parmesan, and herbs",
+        "Layer in baking dish: sauce, noodles, ricotta mixture, mozzarella",
+        "Repeat layers, ending with mozzarella on top",
+        "Cover with foil and bake at 375\u00b0F for 45 minutes",
+        "Uncover and bake 15 more minutes until bubbly and golden"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2cc",
+    "id": "55",
+    "name": "Chicken Parmesan",
+    "description": "Breaded chicken with marinara and melted cheese",
+    "image_url": "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800&q=80",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/chicken-parmesan",
+    "grocery_url": "https://example.com/grocery/chicken-parmesan",
+    "restaurant_url": "https://example.com/restaurants/chicken-parmesan",
+    "recipe": {
+      "ingredients": [
+        "4 chicken breasts",
+        "2 cups breadcrumbs",
+        "1 cup parmesan",
+        "2 eggs",
+        "Marinara sauce",
+        "Mozzarella cheese",
+        "Basil"
+      ],
+      "instructions": [
+        "Pound chicken thin and season",
+        "Coat in flour, then egg, then breadcrumb-parmesan mixture",
+        "Fry in oil until golden and cooked through",
+        "Place in baking dish, top with marinara and mozzarella",
+        "Broil until cheese melts and bubbles",
+        "Garnish with basil and serve with pasta"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2cd",
+    "id": "56",
+    "name": "Tiramisu",
+    "description": "Coffee-soaked dessert with mascarpone cream",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/oqdcvu0q_image.png",
+    "cuisine": "Italian",
+    "meal_type": "dessert",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/tiramisu",
+    "grocery_url": "https://example.com/grocery/tiramisu",
+    "restaurant_url": "https://example.com/restaurants/tiramisu",
+    "recipe": {
+      "ingredients": [
+        "6 egg yolks",
+        "3/4 cup sugar",
+        "1 1/3 cups mascarpone",
+        "2 cups heavy cream",
+        "2 cups espresso",
+        "Ladyfinger cookies",
+        "Cocoa powder"
+      ],
+      "instructions": [
+        "Whisk egg yolks and sugar until thick and pale",
+        "Fold in mascarpone",
+        "Whip cream and fold into mixture",
+        "Dip ladyfingers briefly in espresso",
+        "Layer: ladyfingers, mascarpone cream, ladyfingers, cream",
+        "Dust top with cocoa powder",
+        "Refrigerate 4 hours or overnight before serving"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2ce",
+    "id": "57",
+    "name": "Meatball Sub",
+    "description": "Italian meatballs in marinara on a sub roll",
+    "image_url": "https://img.spoonacular.com/recipes/633394-636x393.jpg",
+    "cuisine": "Italian",
+    "meal_type": "lunch",
+    "tags": [
+      "comfort-food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/meatball-sub",
+    "grocery_url": "https://example.com/grocery/meatball-sub",
+    "restaurant_url": "https://example.com/restaurants/meatball-sub",
+    "recipe": {
+      "ingredients": [
+        "Sub rolls",
+        "Meatballs (see recipe above)",
+        "Marinara sauce",
+        "Mozzarella cheese",
+        "Parmesan",
+        "Italian herbs"
+      ],
+      "instructions": [
+        "Heat meatballs in marinara sauce",
+        "Slice sub rolls and toast lightly",
+        "Fill rolls with meatballs and sauce",
+        "Top with mozzarella and parmesan",
+        "Broil until cheese melts",
+        "Sprinkle with Italian herbs and serve hot"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2cf",
+    "id": "58",
+    "name": "Caesar Salad",
+    "description": "Romaine lettuce with Caesar dressing and croutons",
+    "image_url": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=800&q=80",
+    "cuisine": "Italian",
+    "meal_type": "lunch",
+    "tags": [
+      "healthy"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/caesar-salad",
+    "grocery_url": "https://example.com/grocery/caesar-salad",
+    "restaurant_url": "https://example.com/restaurants/caesar-salad",
+    "recipe": {
+      "ingredients": [
+        "Romaine lettuce",
+        "Caesar dressing",
+        "Parmesan cheese",
+        "Croutons",
+        "Lemon juice",
+        "Black pepper"
+      ],
+      "instructions": [
+        "Wash and chop romaine lettuce",
+        "Toss lettuce with Caesar dressing",
+        "Add croutons and toss again",
+        "Top with shaved parmesan",
+        "Squeeze fresh lemon juice over top",
+        "Season with black pepper and serve"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d0",
+    "id": "59",
+    "name": "Garlic Bread",
+    "description": "Toasted bread with garlic butter",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/59lfeway_image.png",
+    "cuisine": "Italian",
+    "meal_type": "snack",
+    "tags": [
+      "vegetarian"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/garlic-bread",
+    "grocery_url": "https://example.com/grocery/garlic-bread",
+    "restaurant_url": "https://example.com/restaurants/garlic-bread",
+    "recipe": {
+      "ingredients": [
+        "1 French bread loaf",
+        "1/2 cup butter softened",
+        "4 garlic cloves minced",
+        "2 tbsp parsley",
+        "Parmesan cheese"
+      ],
+      "instructions": [
+        "Preheat oven to 400\u00b0F (200\u00b0C)",
+        "Mix butter, garlic, and parsley",
+        "Slice bread in half lengthwise",
+        "Spread garlic butter generously on cut sides",
+        "Sprinkle with parmesan",
+        "Bake 10-12 minutes until golden and crispy"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d1",
+    "id": "60",
+    "name": "Cannoli",
+    "description": "Crispy pastry tubes filled with sweet ricotta",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/gujvz2pf_image.png",
+    "cuisine": "Italian",
+    "meal_type": "dessert",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/cannoli",
+    "grocery_url": "https://example.com/grocery/cannoli",
+    "restaurant_url": "https://example.com/restaurants/cannoli",
+    "recipe": {
+      "ingredients": [
+        "Cannoli shells",
+        "2 cups ricotta",
+        "1 cup powdered sugar",
+        "1 tsp vanilla",
+        "Mini chocolate chips",
+        "Pistachios"
+      ],
+      "instructions": [
+        "Drain ricotta to remove excess moisture",
+        "Mix ricotta with powdered sugar and vanilla until smooth",
+        "Fold in chocolate chips",
+        "Pipe filling into cannoli shells just before serving",
+        "Dip ends in chopped pistachios or more chocolate chips",
+        "Dust with powdered sugar"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d2",
+    "id": "61",
+    "name": "Orange Chicken",
+    "description": "Crispy chicken in sweet orange sauce",
+    "image_url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=800&q=80",
+    "cuisine": "Chinese",
+    "meal_type": "dinner",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/orange-chicken",
+    "grocery_url": "https://example.com/grocery/orange-chicken",
+    "restaurant_url": "https://example.com/restaurants/orange-chicken",
+    "recipe": {
+      "ingredients": [
+        "1 lb chicken breast cubed",
+        "1 cup flour",
+        "2 eggs",
+        "Orange zest and juice",
+        "1/2 cup sugar",
+        "1/4 cup soy sauce",
+        "Rice vinegar",
+        "Ginger and garlic"
+      ],
+      "instructions": [
+        "Coat chicken in flour, dip in egg, coat in flour again",
+        "Fry until golden and crispy",
+        "Make sauce: simmer orange juice, zest, sugar, soy sauce, vinegar, ginger, and garlic",
+        "Toss fried chicken in sauce",
+        "Garnish with orange zest and serve over rice"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d4",
+    "id": "63",
+    "name": "Chicken Fried Rice",
+    "description": "Wok-fried rice with chicken and vegetables",
+    "image_url": "https://img.spoonacular.com/recipes/637996-636x393.jpg",
+    "cuisine": "Chinese",
+    "meal_type": "lunch",
+    "tags": [
+      "quick"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/chicken-fried-rice",
+    "grocery_url": "https://example.com/grocery/chicken-fried-rice",
+    "restaurant_url": "https://example.com/restaurants/chicken-fried-rice",
+    "recipe": {
+      "ingredients": [
+        "3 cups cooked rice (day-old)",
+        "2 chicken breasts diced",
+        "2 eggs",
+        "Frozen peas and carrots",
+        "Soy sauce",
+        "Sesame oil",
+        "Green onions"
+      ],
+      "instructions": [
+        "Scramble eggs and set aside",
+        "Stir-fry chicken until cooked",
+        "Add vegetables and stir-fry",
+        "Add rice and break up clumps",
+        "Add soy sauce and sesame oil",
+        "Toss in scrambled eggs, garnish with green onions"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d5",
+    "id": "64",
+    "name": "Lo Mein",
+    "description": "Stir-fried soft noodles with vegetables",
+    "image_url": "https://img.spoonacular.com/recipes/638174-636x393.jpg",
+    "cuisine": "Chinese",
+    "meal_type": "lunch",
+    "tags": [
+      "quick"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/lo-mein",
+    "grocery_url": "https://example.com/grocery/lo-mein",
+    "restaurant_url": "https://example.com/restaurants/lo-mein",
+    "recipe": {
+      "ingredients": [
+        "Lo mein noodles",
+        "Mixed vegetables",
+        "Chicken or shrimp",
+        "3 tbsp soy sauce",
+        "2 tbsp oyster sauce",
+        "Sesame oil",
+        "Garlic and ginger"
+      ],
+      "instructions": [
+        "Cook noodles according to package, drain",
+        "Stir-fry protein until cooked",
+        "Add vegetables and stir-fry",
+        "Add noodles, soy sauce, oyster sauce, and sesame oil",
+        "Toss everything together",
+        "Serve hot, garnished with sesame seeds"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d6",
+    "id": "65",
+    "name": "Sweet & Sour Chicken",
+    "description": "Crispy chicken in tangy sweet sauce",
+    "image_url": "https://img.spoonacular.com/recipes/662422-636x393.jpg",
+    "cuisine": "Chinese",
+    "meal_type": "dinner",
+    "tags": [
+      "sweet"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/sweet-&-sour-chicken",
+    "grocery_url": "https://example.com/grocery/sweet-&-sour-chicken",
+    "restaurant_url": "https://example.com/restaurants/sweet-&-sour-chicken",
+    "recipe": {
+      "ingredients": [
+        "1 lb chicken cubed",
+        "Cornstarch",
+        "Egg",
+        "Bell peppers",
+        "Pineapple chunks",
+        "1/2 cup sugar",
+        "1/4 cup vinegar",
+        "Ketchup",
+        "Soy sauce"
+      ],
+      "instructions": [
+        "Coat chicken in cornstarch and egg, fry until crispy",
+        "Stir-fry peppers and pineapple",
+        "Mix sugar, vinegar, ketchup, and soy sauce for sauce",
+        "Add sauce to pan and simmer until thickened",
+        "Toss chicken with vegetables and sauce",
+        "Serve over rice"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d7",
+    "id": "66",
+    "name": "Dumplings",
+    "description": "Steamed or fried pork dumplings",
+    "image_url": "https://plus.unsplash.com/premium_photo-1673769108039-d6bdbccb85ed?w=800&q=80",
+    "cuisine": "Chinese",
+    "meal_type": "snack",
+    "tags": [
+      "authentic"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/dumplings",
+    "grocery_url": "https://example.com/grocery/dumplings",
+    "restaurant_url": "https://example.com/restaurants/dumplings",
+    "recipe": {
+      "ingredients": [
+        "Dumpling wrappers",
+        "1 lb ground pork",
+        "Cabbage chopped",
+        "Green onions",
+        "Ginger",
+        "Soy sauce",
+        "Sesame oil"
+      ],
+      "instructions": [
+        "Mix pork, cabbage, green onions, ginger, soy sauce, and sesame oil",
+        "Place 1 tbsp filling in center of each wrapper",
+        "Fold and pleat edges to seal",
+        "Steam 8-10 minutes or pan-fry until golden",
+        "Serve with dipping sauce"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d8",
+    "id": "67",
+    "name": "Egg Rolls",
+    "description": "Crispy fried rolls with vegetable filling",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/alnr7q20_image.png",
+    "cuisine": "Chinese",
+    "meal_type": "snack",
+    "tags": [
+      "crispy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "eggs",
+      "gluten"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/egg-rolls",
+    "grocery_url": "https://example.com/grocery/egg-rolls",
+    "restaurant_url": "https://example.com/restaurants/egg-rolls",
+    "recipe": {
+      "ingredients": [
+        "Egg roll wrappers",
+        "1 lb ground pork",
+        "Cabbage shredded",
+        "Carrots julienned",
+        "Bean sprouts",
+        "Soy sauce",
+        "Ginger",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "Stir-fry pork until cooked",
+        "Add vegetables and cook until softened",
+        "Season with soy sauce and ginger, let cool",
+        "Place filling on wrapper, roll tightly, seal edges with water",
+        "Fry in 350\u00b0F oil until golden brown",
+        "Drain and serve with sweet and sour sauce"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2d9",
+    "id": "68",
+    "name": "Beef & Broccoli",
+    "description": "Tender beef with broccoli in brown sauce",
+    "image_url": "https://img.spoonacular.com/recipes/636167-636x393.jpg",
+    "cuisine": "Chinese",
+    "meal_type": "dinner",
+    "tags": [
+      "healthy"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/beef-&-broccoli",
+    "grocery_url": "https://example.com/grocery/beef-&-broccoli",
+    "restaurant_url": "https://example.com/restaurants/beef-&-broccoli",
+    "recipe": {
+      "ingredients": [
+        "1 lb flank steak sliced thin",
+        "Broccoli florets",
+        "1/4 cup soy sauce",
+        "2 tbsp oyster sauce",
+        "Garlic and ginger",
+        "Cornstarch",
+        "Rice"
+      ],
+      "instructions": [
+        "Marinate beef in soy sauce and cornstarch",
+        "Blanch broccoli until bright green",
+        "Stir-fry beef in hot wok until browned",
+        "Add garlic and ginger",
+        "Add broccoli and sauce (soy sauce, oyster sauce)",
+        "Toss until sauce thickens, serve over rice"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2da",
+    "id": "69",
+    "name": "Kung Pao Chicken",
+    "description": "Spicy stir-fry with peanuts and chilies",
+    "image_url": "https://img.spoonacular.com/recipes/649129-636x393.jpg",
+    "cuisine": "Chinese",
+    "meal_type": "dinner",
+    "tags": [
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "nuts"
+    ],
+    "price_range": "$$",
+    "recipe_url": "https://example.com/recipes/kung-pao-chicken",
+    "grocery_url": "https://example.com/grocery/kung-pao-chicken",
+    "restaurant_url": "https://example.com/restaurants/kung-pao-chicken",
+    "recipe": {
+      "ingredients": [
+        "1 lb chicken cubed",
+        "Peanuts",
+        "Dried chili peppers",
+        "Soy sauce",
+        "Rice vinegar",
+        "Sugar",
+        "Cornstarch",
+        "Garlic and ginger",
+        "Green onions"
+      ],
+      "instructions": [
+        "Marinate chicken in soy sauce and cornstarch",
+        "Stir-fry dried chilies until fragrant",
+        "Add chicken and cook until done",
+        "Add garlic, ginger, and peanuts",
+        "Mix sauce: soy sauce, vinegar, sugar",
+        "Add sauce and toss, garnish with green onions"
+      ]
+    }
+  },
+  {
+    "_id": "6920cff04741a3e436c6e2db",
+    "id": "70",
+    "name": "Crab Rangoon",
+    "description": "Fried wontons with cream cheese and crab",
+    "image_url": "https://images.unsplash.com/photo-1761315413941-81bbdc4c34f2?w=800&q=80",
+    "cuisine": "Chinese",
+    "meal_type": "snack",
+    "tags": [
+      "crispy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "shellfish"
+    ],
+    "price_range": "$",
+    "recipe_url": "https://example.com/recipes/crab-rangoon",
+    "grocery_url": "https://example.com/grocery/crab-rangoon",
+    "restaurant_url": "https://example.com/restaurants/crab-rangoon",
+    "recipe": {
+      "ingredients": [
+        "Wonton wrappers",
+        "8 oz cream cheese",
+        "1/2 cup crab meat",
+        "2 green onions",
+        "Garlic powder",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "Mix softened cream cheese, crab, green onions, and garlic powder",
+        "Place 1 tsp filling in center of each wrapper",
+        "Moisten edges and fold into triangle or purse shape",
+        "Fry in 350\u00b0F oil until golden",
+        "Drain and serve hot with sweet and sour sauce"
+      ]
+    }
+  },
+  {
+    "_id": "6922fee5d4de053e120d3255",
+    "name": "Bacon",
+    "description": "Crispy strips of savory bacon",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/go7i2dv7_image.png",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "tags": [
+      "meat",
+      "breakfast",
+      "crispy"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "8-12 strips thick-cut bacon",
+        "Black pepper (optional)",
+        "Brown sugar or maple syrup (optional, for candied bacon)"
+      ],
+      "instructions": [
+        "Preheat oven to 400\u00b0F (200\u00b0C) and line a baking sheet with parchment paper or foil",
+        "Arrange bacon strips in a single layer without overlapping",
+        "For crispy bacon: bake 15-20 minutes. For chewier bacon: bake 12-15 minutes",
+        "For stovetop method: heat a large skillet over medium heat and cook 4-5 minutes per side",
+        "Transfer cooked bacon to paper towels to drain excess grease",
+        "Optional: sprinkle with black pepper or brush with maple syrup in last 2 minutes of cooking",
+        "Let rest 1 minute before serving for maximum crispiness"
+      ],
+      "prep_time": "2 minutes",
+      "cook_time": "15-20 minutes",
+      "servings": "4",
+      "difficulty": "Easy"
+    },
+    "id": "600897c9-1a08-4751-9da0-b516f1884704"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3256",
+    "name": "Omelette",
+    "description": "Fluffy egg omelette with your choice of fillings",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/m2cei1k6_image.png",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "tags": [
+      "eggs",
+      "breakfast",
+      "protein"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "eggs"
+    ],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "3 large eggs",
+        "2 tablespoons butter, divided",
+        "2 tablespoons milk or cream",
+        "1/4 cup shredded cheese (cheddar, gruy\u00e8re, or swiss)",
+        "Salt and freshly ground black pepper",
+        "Optional fillings: diced ham, saut\u00e9ed mushrooms, bell peppers, fresh herbs"
+      ],
+      "instructions": [
+        "Crack eggs into a bowl, add milk, salt, and pepper. Whisk vigorously until fully combined and slightly frothy",
+        "Prepare any fillings: saut\u00e9 vegetables until tender, dice meats, chop herbs",
+        "Heat 1 tablespoon butter in an 8-inch non-stick skillet over medium heat until foaming",
+        "Pour in egg mixture and let sit for 10 seconds",
+        "Using a spatula, gently push cooked edges toward center while tilting pan to let uncooked egg flow to edges",
+        "When eggs are mostly set but still slightly wet on top (about 2 minutes), add cheese and fillings to one half",
+        "Fold omelette in half using spatula, cook 30 seconds more",
+        "Slide onto plate, dot with remaining butter, and serve immediately"
+      ],
+      "prep_time": "5 minutes",
+      "cook_time": "5 minutes",
+      "servings": "1",
+      "difficulty": "Medium"
+    },
+    "id": "475c17b6-07c9-4f9e-b6ec-925ccb5a7f95"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3257",
+    "name": "Donut",
+    "description": "Sweet glazed donut with toppings",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/phixrm9u_image.png",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "tags": [
+      "sweet",
+      "dessert",
+      "breakfast"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "eggs",
+      "dairy"
+    ],
+    "price_range": "$",
+    "recipe": {
+      "ingredients": [
+        "2 cups all-purpose flour, plus more for dusting",
+        "1/2 cup granulated sugar",
+        "2 teaspoons baking powder",
+        "1/2 teaspoon salt",
+        "1/2 teaspoon ground nutmeg",
+        "3/4 cup whole milk",
+        "2 large eggs, beaten",
+        "2 tablespoons melted butter",
+        "1 teaspoon vanilla extract",
+        "Vegetable oil for frying (about 2 quarts)",
+        "For glaze: 2 cups powdered sugar, 1/4 cup milk, 1 teaspoon vanilla"
+      ],
+      "instructions": [
+        "In a large bowl, whisk together flour, sugar, baking powder, salt, and nutmeg",
+        "In another bowl, combine milk, eggs, melted butter, and vanilla",
+        "Pour wet ingredients into dry ingredients and stir until just combined (don't overmix)",
+        "Cover and refrigerate dough for 30 minutes for easier handling",
+        "Roll out dough on floured surface to 1/2-inch thickness",
+        "Cut out donuts using a 3-inch cutter and 1-inch cutter for holes",
+        "Heat oil to 350-375\u00b0F in a deep pot or fryer",
+        "Carefully lower 2-3 donuts at a time into hot oil using a slotted spoon",
+        "Fry 1-2 minutes per side until golden brown",
+        "Drain on paper towels and let cool slightly",
+        "For glaze: whisk powdered sugar, milk, and vanilla until smooth",
+        "Dip warm donuts into glaze and place on wire rack to set"
+      ],
+      "prep_time": "45 minutes",
+      "cook_time": "15 minutes",
+      "servings": "12 donuts",
+      "difficulty": "Medium"
+    },
+    "id": "16042721-a0c4-4f90-a149-313adaebf0ca"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3258",
+    "name": "French Toast",
+    "description": "Thick slices of bread soaked in egg and grilled to perfection",
+    "image_url": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "tags": [
+      "sweet",
+      "breakfast",
+      "classic"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "eggs",
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "4 thick slices bread (brioche, challah, or Texas toast)",
+        "3 large eggs",
+        "1/2 cup whole milk or half-and-half",
+        "1 teaspoon vanilla extract",
+        "1/2 teaspoon ground cinnamon",
+        "Pinch of nutmeg",
+        "Pinch of salt",
+        "2-3 tablespoons butter for cooking",
+        "Maple syrup for serving",
+        "Powdered sugar for dusting",
+        "Fresh berries (optional)"
+      ],
+      "instructions": [
+        "In a shallow bowl, whisk together eggs, milk, vanilla, cinnamon, nutmeg, and salt until well combined",
+        "Heat a large non-stick skillet or griddle over medium heat and add 1 tablespoon butter",
+        "Dip bread slices one at a time into egg mixture, letting soak 5-10 seconds per side (thicker bread needs more time)",
+        "Let excess egg mixture drip off, then place in hot buttered skillet",
+        "Cook 3-4 minutes per side until golden brown and slightly crispy on edges",
+        "Add more butter to pan between batches as needed",
+        "Transfer cooked French toast to a warm plate",
+        "Dust with powdered sugar, top with fresh berries if using",
+        "Serve immediately with warm maple syrup"
+      ],
+      "prep_time": "5 minutes",
+      "cook_time": "10 minutes",
+      "servings": "4",
+      "difficulty": "Easy"
+    },
+    "id": "9ceb6238-a199-46db-b88c-6a35a5f145bd"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3259",
+    "name": "Waffles",
+    "description": "Golden crispy waffles with berries and syrup",
+    "image_url": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "tags": [
+      "sweet",
+      "breakfast",
+      "fluffy"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "eggs",
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "2 cups all-purpose flour",
+        "2 tablespoons granulated sugar",
+        "1 tablespoon baking powder",
+        "1/2 teaspoon salt",
+        "2 large eggs, separated",
+        "1 3/4 cups whole milk",
+        "1/2 cup melted butter, cooled slightly",
+        "1 teaspoon vanilla extract",
+        "Fresh berries and whipped cream for serving",
+        "Maple syrup for serving"
+      ],
+      "instructions": [
+        "Preheat waffle iron according to manufacturer's instructions",
+        "In a large bowl, whisk together flour, sugar, baking powder, and salt",
+        "In a separate bowl, whisk egg yolks, milk, melted butter, and vanilla",
+        "In a clean bowl, beat egg whites with electric mixer until stiff peaks form",
+        "Pour wet ingredients into dry ingredients and stir until just combined (small lumps are okay)",
+        "Gently fold in beaten egg whites with a spatula until just incorporated",
+        "Lightly grease waffle iron with cooking spray",
+        "Pour about 1/2 to 3/4 cup batter into center of waffle iron (amount varies by iron size)",
+        "Close lid and cook 4-5 minutes until golden brown and steam stops (don't open early!)",
+        "Carefully remove waffle and keep warm in 200\u00b0F oven while cooking remaining batches",
+        "Serve hot topped with butter, berries, whipped cream, and maple syrup"
+      ],
+      "prep_time": "15 minutes",
+      "cook_time": "20 minutes",
+      "servings": "6 waffles",
+      "difficulty": "Medium"
+    },
+    "id": "ac105db2-29d0-45cb-8b32-a93c763830ad"
+  },
+  {
+    "_id": "6922fee5d4de053e120d325a",
+    "name": "French Fries",
+    "description": "Crispy golden French fries",
+    "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "side",
+      "crispy",
+      "potato"
+    ],
+    "dietary_info": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergens": [],
+    "price_range": "$",
+    "recipe": {
+      "ingredients": [
+        "4 large russet potatoes (about 2 lbs)",
+        "2 quarts vegetable oil or peanut oil for frying",
+        "Sea salt or kosher salt",
+        "Optional seasonings: garlic powder, paprika, cajun seasoning"
+      ],
+      "instructions": [
+        "Peel potatoes (optional) and cut into 1/4-inch thick sticks, keeping them uniform for even cooking",
+        "Place cut potatoes in a large bowl of cold water and soak for 30 minutes to remove excess starch",
+        "Drain potatoes and pat completely dry with paper towels (moisture will cause splattering)",
+        "Heat oil in a deep fryer or large heavy pot to 325\u00b0F for the first fry",
+        "Working in batches, fry potatoes for 5-6 minutes until cooked through but not browned",
+        "Remove with slotted spoon and drain on paper towels. Let rest 10 minutes",
+        "Increase oil temperature to 375\u00b0F for the second fry",
+        "Fry potatoes again in batches for 2-3 minutes until golden brown and crispy",
+        "Remove and immediately drain on fresh paper towels",
+        "Season generously with salt while still hot (salt sticks better)",
+        "Optional: toss with additional seasonings like garlic powder or paprika",
+        "Serve immediately for best texture"
+      ],
+      "prep_time": "40 minutes",
+      "cook_time": "20 minutes",
+      "servings": "4",
+      "difficulty": "Medium"
+    },
+    "id": "100c0f1b-a54e-4632-88a9-fe13cef4f39f"
+  },
+  {
+    "_id": "6922fee5d4de053e120d325b",
+    "name": "Steak Frites",
+    "description": "Grilled steak served with crispy fries",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/tkz7b763_image.png",
+    "cuisine": "American",
+    "meal_type": "dinner",
+    "tags": [
+      "steak",
+      "meat",
+      "fries"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$$",
+    "recipe": {
+      "ingredients": [
+        "2 ribeye or sirloin steaks (8-10 oz each, 1-inch thick)",
+        "Coarse salt and freshly ground black pepper",
+        "2 tablespoons olive oil",
+        "3 tablespoons butter",
+        "3 garlic cloves, smashed",
+        "2-3 sprigs fresh thyme",
+        "1 batch French fries (see French Fries recipe)",
+        "Optional: b\u00e9arnaise or peppercorn sauce"
+      ],
+      "instructions": [
+        "Remove steaks from refrigerator 30 minutes before cooking to bring to room temperature",
+        "Pat steaks completely dry with paper towels and season generously on both sides with salt and pepper",
+        "Heat a cast iron skillet over high heat until smoking hot (about 3-4 minutes)",
+        "Add olive oil and swirl to coat pan",
+        "Carefully place steaks in pan without moving them. Sear 3-4 minutes until deep brown crust forms",
+        "Flip steaks and add butter, garlic, and thyme to pan",
+        "Reduce heat to medium-high and cook 3-4 more minutes for medium-rare (130-135\u00b0F internal temp)",
+        "Tilt pan and use a spoon to baste steaks with melted butter continuously",
+        "Transfer steaks to a cutting board and let rest 5-10 minutes (internal temp will rise 5\u00b0F)",
+        "While steaks rest, prepare French fries or reheat if made earlier",
+        "Slice steak against the grain if desired",
+        "Serve steaks alongside hot crispy fries, drizzled with pan butter and optional sauce"
+      ],
+      "prep_time": "35 minutes",
+      "cook_time": "10 minutes",
+      "servings": "2",
+      "difficulty": "Medium"
+    },
+    "id": "47ff0a22-18a8-4753-8d36-5401dfece770"
+  },
+  {
+    "_id": "6922fee5d4de053e120d325c",
+    "name": "Ribeye Steak",
+    "description": "Tender ribeye steak cooked to perfection",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/49pj1eba_image.png",
+    "cuisine": "American",
+    "meal_type": "dinner",
+    "tags": [
+      "steak",
+      "meat",
+      "premium"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$$$",
+    "recipe": {
+      "ingredients": [
+        "1 ribeye steak (16 oz, 1.5 inches thick)",
+        "1 tablespoon coarse sea salt",
+        "1 tablespoon cracked black pepper",
+        "2 tablespoons high-heat oil (avocado or grapeseed)",
+        "4 tablespoons butter",
+        "4 garlic cloves, smashed",
+        "3-4 sprigs fresh rosemary",
+        "2 sprigs fresh thyme",
+        "Flaky sea salt for finishing"
+      ],
+      "instructions": [
+        "Remove steak from refrigerator 45-60 minutes before cooking for even cooking",
+        "Pat steak completely dry with paper towels (critical for a good crust)",
+        "Season all sides generously with salt and pepper, pressing seasoning into meat",
+        "Heat cast iron skillet over high heat until smoking (4-5 minutes)",
+        "Add oil and carefully place steak in pan",
+        "Sear without moving for 4-5 minutes until deep mahogany crust forms",
+        "Flip steak and immediately add butter, garlic, and herbs to pan",
+        "Reduce heat to medium-high and cook 4-5 more minutes, continuously basting with butter",
+        "For medium-rare, cook to internal temp of 130-135\u00b0F (use instant-read thermometer)",
+        "Transfer steak to cutting board and tent loosely with foil",
+        "Let rest 10 minutes (this redistributes juices and raises temp 5\u00b0F)",
+        "Slice against the grain, drizzle with herb butter from pan",
+        "Finish with flaky sea salt and serve immediately"
+      ],
+      "prep_time": "50 minutes",
+      "cook_time": "12 minutes",
+      "servings": "2",
+      "difficulty": "Medium"
+    },
+    "id": "f3630a45-fd30-4f04-89ff-45ac4154b115"
+  },
+  {
+    "_id": "6922fee5d4de053e120d325d",
+    "name": "Grilled Chicken Breast",
+    "description": "Juicy grilled chicken breast with herbs",
+    "image_url": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "dinner",
+    "tags": [
+      "chicken",
+      "healthy",
+      "protein"
+    ],
+    "dietary_info": [],
+    "allergens": [],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "4 boneless, skinless chicken breasts (6-8 oz each)",
+        "3 tablespoons olive oil",
+        "3 garlic cloves, minced",
+        "1 teaspoon dried oregano",
+        "1 teaspoon dried basil",
+        "1/2 teaspoon paprika",
+        "1 teaspoon salt",
+        "1/2 teaspoon black pepper",
+        "Juice of 1 lemon",
+        "Fresh parsley for garnish"
+      ],
+      "instructions": [
+        "Place chicken breasts between plastic wrap and pound to even 1/2-inch thickness for uniform cooking",
+        "In a bowl, whisk together olive oil, garlic, oregano, basil, paprika, salt, pepper, and lemon juice",
+        "Place chicken in a ziplock bag or shallow dish and pour marinade over",
+        "Massage marinade into chicken, seal, and refrigerate 30 minutes to 2 hours",
+        "Preheat grill to medium-high heat (400-450\u00b0F) and oil grates",
+        "Remove chicken from marinade and let excess drip off",
+        "Place chicken on grill and close lid. Cook 6-7 minutes without moving",
+        "Flip chicken once and cook another 6-7 minutes",
+        "Check internal temperature reaches 165\u00b0F in thickest part",
+        "Remove from grill and let rest 5 minutes before slicing",
+        "Slice on diagonal, garnish with fresh parsley and additional lemon juice",
+        "Serve with your favorite sides"
+      ],
+      "prep_time": "40 minutes",
+      "cook_time": "14 minutes",
+      "servings": "4",
+      "difficulty": "Easy"
+    },
+    "id": "6ca7c0ec-1d59-4287-bded-228514b6c085"
+  },
+  {
+    "_id": "6922fee5d4de053e120d325e",
+    "name": "Fried Chicken Sandwich",
+    "description": "Crispy fried chicken sandwich with pickles and sauce",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/6iztjsni_image.png",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "sandwich",
+      "chicken",
+      "crispy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "2 large boneless, skinless chicken breasts, halved horizontally",
+        "1 cup buttermilk",
+        "1 tablespoon hot sauce",
+        "1 1/2 cups all-purpose flour",
+        "1 tablespoon paprika",
+        "1 teaspoon garlic powder",
+        "1 teaspoon onion powder",
+        "1/2 teaspoon cayenne pepper",
+        "Salt and black pepper",
+        "Vegetable oil for frying",
+        "4 brioche buns, toasted",
+        "Mayonnaise or spicy mayo",
+        "Dill pickle slices",
+        "Shredded lettuce",
+        "Tomato slices (optional)"
+      ],
+      "instructions": [
+        "Pound chicken to 1/2-inch even thickness between plastic wrap",
+        "Combine buttermilk and hot sauce in a bowl. Add chicken and marinate 2-4 hours (or overnight)",
+        "In a shallow dish, mix flour, paprika, garlic powder, onion powder, cayenne, 2 tsp salt, and 1 tsp pepper",
+        "Remove chicken from buttermilk, letting excess drip off",
+        "Dredge each piece in seasoned flour, pressing to adhere well",
+        "Heat 1 inch of oil in a large cast iron skillet to 350\u00b0F",
+        "Carefully add chicken pieces without crowding (work in batches)",
+        "Fry 5-6 minutes per side until golden brown and internal temp reaches 165\u00b0F",
+        "Drain on wire rack over paper towels",
+        "Toast brioche buns cut-side down in pan or on grill",
+        "Spread mayo on bottom bun, add fried chicken, pickles, lettuce, and tomato if using",
+        "Top with bun and serve immediately while hot and crispy"
+      ],
+      "prep_time": "2 hours 15 minutes",
+      "cook_time": "15 minutes",
+      "servings": "4",
+      "difficulty": "Medium"
+    },
+    "id": "d1be00b7-68ad-467b-b3a9-630126f69424"
+  },
+  {
+    "_id": "6922fee5d4de053e120d325f",
+    "name": "Chicken Nuggets",
+    "description": "Golden crispy chicken nuggets",
+    "image_url": "https://customer-assets.emergentagent.com/job_foodmatch-10/artifacts/5bhzq41a_image.png",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "chicken",
+      "crispy",
+      "kid-friendly"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$",
+    "recipe": {
+      "ingredients": [
+        "1 lb boneless, skinless chicken breasts, cut into 1.5-inch pieces",
+        "1 cup all-purpose flour",
+        "2 large eggs, beaten",
+        "2 cups panko breadcrumbs",
+        "1/2 cup grated parmesan cheese",
+        "1 teaspoon garlic powder",
+        "1 teaspoon paprika",
+        "1/2 teaspoon onion powder",
+        "Salt and black pepper",
+        "Vegetable oil for frying",
+        "Your favorite dipping sauces"
+      ],
+      "instructions": [
+        "Pat chicken pieces dry with paper towels and season with salt and pepper",
+        "Set up breading station: flour in first dish, beaten eggs in second dish",
+        "In third dish, combine panko, parmesan, garlic powder, paprika, onion powder, 1 tsp salt, 1/2 tsp pepper",
+        "Coat each chicken piece in flour, shaking off excess",
+        "Dip in beaten egg, letting excess drip off",
+        "Press into panko mixture, coating thoroughly on all sides",
+        "Place breaded nuggets on a plate and refrigerate 15 minutes (helps coating adhere)",
+        "Heat 2 inches of oil in heavy pot or deep fryer to 350-375\u00b0F",
+        "Working in batches, carefully add nuggets without crowding",
+        "Fry 4-5 minutes until golden brown and internal temp reaches 165\u00b0F",
+        "Remove with slotted spoon and drain on paper towel-lined wire rack",
+        "Keep cooked nuggets warm in 200\u00b0F oven while frying remaining batches",
+        "Serve hot with ketchup, honey mustard, BBQ sauce, or ranch dressing"
+      ],
+      "prep_time": "25 minutes",
+      "cook_time": "15 minutes",
+      "servings": "4",
+      "difficulty": "Easy"
+    },
+    "id": "16bf35d0-56a8-4435-bf0a-1016d3b8012f"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3260",
+    "name": "Baked Potato",
+    "description": "Fluffy baked potato with butter and toppings",
+    "image_url": "https://images.unsplash.com/photo-1600850056064-a8b380df8395?w=800&q=80",
+    "cuisine": "American",
+    "meal_type": "dinner",
+    "tags": [
+      "potato",
+      "side",
+      "comfort"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$",
+    "recipe": {
+      "ingredients": [
+        "4 large russet potatoes (8-10 oz each)",
+        "2 tablespoons olive oil",
+        "2 tablespoons coarse sea salt",
+        "4 tablespoons butter",
+        "1 cup sour cream",
+        "1 cup shredded cheddar cheese",
+        "4 strips cooked bacon, crumbled",
+        "2 tablespoons chopped fresh chives",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Preheat oven to 425\u00b0F (220\u00b0C)",
+        "Scrub potatoes thoroughly under running water and pat dry",
+        "Pierce each potato 6-8 times with a fork to allow steam to escape",
+        "Rub potatoes all over with olive oil",
+        "Sprinkle generously with coarse salt, rubbing it into the skin",
+        "Place potatoes directly on middle oven rack (put a baking sheet on lower rack to catch drips)",
+        "Bake 50-60 minutes until skin is crispy and inside is tender when squeezed (use oven mitt)",
+        "For extra crispy skin: increase temp to 450\u00b0F for last 10 minutes",
+        "Remove from oven and let cool 2-3 minutes",
+        "Cut a deep X in top of each potato and gently squeeze ends to open",
+        "Fluff inside with a fork",
+        "Add 1 tablespoon butter to each potato and season with salt and pepper",
+        "Top with sour cream, cheddar cheese, bacon crumbles, and fresh chives",
+        "Serve immediately while hot"
+      ],
+      "prep_time": "5 minutes",
+      "cook_time": "60 minutes",
+      "servings": "4",
+      "difficulty": "Easy"
+    },
+    "id": "c999799a-6138-4ada-9740-48df7ce26c4e"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3261",
+    "name": "Chips and Guac",
+    "description": "Fresh tortilla chips with creamy guacamole",
+    "image_url": "https://images.unsplash.com/photo-1613945376108-857116d8c8d2?w=800&q=80",
+    "cuisine": "Mexican",
+    "meal_type": "lunch",
+    "tags": [
+      "appetizer",
+      "avocado",
+      "chips"
+    ],
+    "dietary_info": [
+      "vegan",
+      "vegetarian"
+    ],
+    "allergens": [],
+    "price_range": "$",
+    "recipe": {
+      "ingredients": [
+        "3 ripe avocados",
+        "1/4 cup finely diced red onion",
+        "1 jalape\u00f1o, seeded and finely diced",
+        "2 tablespoons fresh cilantro, chopped",
+        "Juice of 1-2 limes (about 2-3 tablespoons)",
+        "1/2 teaspoon ground cumin",
+        "1/2 teaspoon salt (or to taste)",
+        "1 small tomato, diced (optional)",
+        "1 garlic clove, minced (optional)",
+        "Tortilla chips for serving"
+      ],
+      "instructions": [
+        "Cut avocados in half lengthwise around the pit, twist to separate halves",
+        "Remove pit carefully and scoop flesh into a medium bowl",
+        "Add lime juice immediately to prevent browning",
+        "Mash avocados with a fork to desired consistency (chunky or smooth)",
+        "Add diced onion, jalape\u00f1o, cilantro, cumin, and salt",
+        "Fold ingredients together gently with a spoon",
+        "Taste and adjust seasoning, adding more lime juice or salt as needed",
+        "If using, fold in diced tomatoes and minced garlic",
+        "For best flavor, let sit at room temperature for 10-15 minutes before serving",
+        "Transfer to serving bowl and smooth the top",
+        "Optional: press plastic wrap directly onto surface to prevent browning if making ahead",
+        "Serve immediately with tortilla chips",
+        "Best consumed within 2-3 hours of making"
+      ],
+      "prep_time": "10 minutes",
+      "cook_time": "0 minutes",
+      "servings": "6",
+      "difficulty": "Easy"
+    },
+    "id": "b2086a2b-25cb-4d79-a726-f171cb99bb00"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3262",
+    "name": "Penne Alla Vodka",
+    "description": "Penne pasta in creamy tomato vodka sauce",
+    "image_url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "pasta",
+      "creamy",
+      "tomato"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "1 lb penne pasta",
+        "2 tablespoons olive oil",
+        "4 garlic cloves, minced",
+        "1/2 teaspoon red pepper flakes",
+        "1/4 cup vodka",
+        "1 can (28 oz) crushed tomatoes",
+        "1 cup heavy cream",
+        "1/2 cup grated parmesan cheese",
+        "1/4 cup fresh basil, chopped",
+        "2 tablespoons butter",
+        "Salt and black pepper to taste"
+      ],
+      "instructions": [
+        "Bring large pot of salted water to boil for pasta",
+        "Heat olive oil in large saut\u00e9 pan over medium heat",
+        "Add garlic and red pepper flakes, saut\u00e9 1 minute until fragrant (don't burn)",
+        "Remove pan from heat and carefully add vodka (it may flame briefly)",
+        "Return to heat and simmer 2 minutes to cook off alcohol",
+        "Add crushed tomatoes and 1 teaspoon salt, stir well",
+        "Simmer sauce for 10-15 minutes, stirring occasionally",
+        "Meanwhile, cook penne according to package directions until al dente",
+        "Reserve 1 cup pasta water before draining",
+        "Reduce sauce heat to low and stir in heavy cream",
+        "Add butter and half the parmesan, stirring until melted and smooth",
+        "Drain pasta and add to sauce, tossing to coat",
+        "Add reserved pasta water 1/4 cup at a time if sauce is too thick",
+        "Stir in fresh basil and season with salt and pepper",
+        "Serve immediately topped with remaining parmesan"
+      ],
+      "prep_time": "10 minutes",
+      "cook_time": "25 minutes",
+      "servings": "6",
+      "difficulty": "Medium"
+    },
+    "id": "16865528-c386-4629-8d91-2b43d1fa8c38"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3263",
+    "name": "Spaghetti and Meatsauce",
+    "description": "Classic spaghetti with rich homemade meatsauce",
+    "image_url": "https://images.unsplash.com/photo-1622973536968-3ead9e780960?w=800&q=80",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "pasta",
+      "meatballs",
+      "classic"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "For meatballs: 1 lb ground beef (80/20), 1/2 cup breadcrumbs, 1/4 cup milk, 1 egg, 1/4 cup parmesan, 3 garlic cloves minced, 2 tbsp parsley, salt, pepper",
+        "For sauce: 2 cans (28 oz each) crushed tomatoes, 1 onion diced, 4 garlic cloves minced, 2 tbsp olive oil, 1 tbsp sugar, fresh basil, salt, pepper",
+        "1 lb spaghetti",
+        "Extra parmesan and basil for serving"
+      ],
+      "instructions": [
+        "For meatballs: Soak breadcrumbs in milk for 5 minutes",
+        "In large bowl, combine beef, soaked breadcrumbs, egg, parmesan, garlic, parsley, 1 tsp salt, 1/2 tsp pepper",
+        "Mix gently with hands until just combined (don't overmix)",
+        "Form into 1.5-inch meatballs (about 20-24 meatballs)",
+        "Heat 2 tablespoons oil in large pot over medium-high heat",
+        "Brown meatballs in batches, about 2 minutes per side (they don't need to be cooked through)",
+        "Remove meatballs and set aside",
+        "In same pot, saut\u00e9 onion until softened, 5 minutes",
+        "Add garlic, cook 1 minute",
+        "Add crushed tomatoes, sugar, 1 tsp salt, 1/2 tsp pepper",
+        "Bring to simmer, then nestle meatballs into sauce",
+        "Cover and simmer 30 minutes, stirring occasionally",
+        "Meanwhile, cook spaghetti according to package directions until al dente",
+        "Stir fresh basil into sauce in last 5 minutes",
+        "Drain pasta and toss with some sauce in a large bowl",
+        "Serve pasta topped with meatballs, extra sauce, parmesan, and fresh basil"
+      ],
+      "prep_time": "30 minutes",
+      "cook_time": "45 minutes",
+      "servings": "6",
+      "difficulty": "Medium"
+    },
+    "id": "34ff9245-a17a-4f7f-b04a-e190b7ba0445"
+  },
+  {
+    "_id": "6922fee5d4de053e120d3264",
+    "name": "Ravioli",
+    "description": "Stuffed pasta pillows with cheese and herbs",
+    "image_url": "https://images.unsplash.com/photo-1587740908075-9e245070dfaa?w=800&q=80",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "pasta",
+      "cheese",
+      "stuffed"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ],
+    "price_range": "$$",
+    "recipe": {
+      "ingredients": [
+        "For pasta: 2 cups all-purpose flour, 3 large eggs, 1 tablespoon olive oil, pinch of salt",
+        "For filling: 1 cup ricotta cheese, 1/2 cup grated parmesan, 1 cup cooked spinach (squeezed dry), 1 egg yolk, nutmeg, salt, pepper",
+        "For sauce: 4 tablespoons butter, 8-10 fresh sage leaves, salt",
+        "Semolina flour for dusting"
+      ],
+      "instructions": [
+        "For pasta dough: Mound flour on work surface, make a well in center",
+        "Add eggs, olive oil, and salt to well",
+        "Using a fork, gradually incorporate flour into eggs until dough forms",
+        "Knead dough 8-10 minutes until smooth and elastic",
+        "Wrap in plastic and rest 30 minutes at room temperature",
+        "For filling: Mix ricotta, parmesan, spinach, egg yolk, pinch of nutmeg, salt, and pepper until combined",
+        "Divide pasta dough into 4 pieces, keep covered",
+        "Roll out one piece very thin (setting 6-7 on pasta machine, or 1/16-inch by hand)",
+        "Place small spoonfuls of filling (1 teaspoon each) in rows 2 inches apart on pasta sheet",
+        "Brush water around each mound of filling",
+        "Top with second pasta sheet and press firmly around each filling mound to seal",
+        "Cut into squares with a knife or fluted pasta cutter",
+        "Place on semolina-dusted baking sheet, don't let ravioli touch",
+        "Bring large pot of salted water to gentle boil",
+        "Cook ravioli in batches 3-4 minutes until they float",
+        "Meanwhile, melt butter in large skillet with sage leaves until butter browns slightly",
+        "Remove ravioli with slotted spoon directly into sage butter",
+        "Toss gently to coat and serve immediately with grated parmesan"
+      ],
+      "prep_time": "90 minutes",
+      "cook_time": "15 minutes",
+      "servings": "4",
+      "difficulty": "Hard"
+    },
+    "id": "37ffd75f-2fb5-4c95-a2b9-12d5fd495e74"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54a2",
+    "id": "8900adb6-ba86-40d2-a999-bca30b275fc9",
+    "name": "Pho",
+    "description": "Vietnamese noodle soup with aromatic broth, rice noodles, and herbs",
+    "image_url": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=800",
+    "cuisine": "Vietnamese",
+    "meal_type": "lunch",
+    "tags": [
+      "comfort food",
+      "soup"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54a3",
+    "id": "fd60e42d-e01f-40e6-bbd0-e8eea93a3e4d",
+    "name": "Pad See Ew",
+    "description": "Thai stir-fried wide rice noodles with soy sauce and vegetables",
+    "image_url": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800",
+    "cuisine": "Thai",
+    "meal_type": "dinner",
+    "tags": [
+      "noodles",
+      "savory"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54a4",
+    "id": "8d988adf-d2c7-43fc-97b4-ad2c0fd0becf",
+    "name": "Shakshuka",
+    "description": "Middle Eastern eggs poached in spicy tomato sauce",
+    "image_url": "https://images.unsplash.com/photo-1589002860910-3c5e0e0c2c59?w=800",
+    "cuisine": "Middle Eastern",
+    "meal_type": "breakfast",
+    "tags": [
+      "eggs",
+      "spicy"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "eggs"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54a5",
+    "id": "793f355d-cbba-4ac5-ab17-941c435ec2ac",
+    "name": "Chicken Tikka Masala",
+    "description": "Creamy tomato curry with tender marinated chicken",
+    "image_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800",
+    "cuisine": "Indian",
+    "meal_type": "dinner",
+    "tags": [
+      "curry",
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54a6",
+    "id": "ffa5ced7-8698-4e52-8a91-53cc57c9e601",
+    "name": "Bibimbap",
+    "description": "Korean rice bowl with vegetables, egg, and gochujang",
+    "image_url": "https://images.unsplash.com/photo-1553163147-622ab57be1c7?w=800",
+    "cuisine": "Korean",
+    "meal_type": "lunch",
+    "tags": [
+      "rice bowl",
+      "healthy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "eggs",
+      "soy"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54a7",
+    "id": "76c3ec8b-da14-426b-8a82-15661574b311",
+    "name": "Ceviche",
+    "description": "Fresh raw fish cured in citrus juice with onions and cilantro",
+    "image_url": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800",
+    "cuisine": "Peruvian",
+    "meal_type": "appetizer",
+    "tags": [
+      "seafood",
+      "fresh"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "shellfish"
+    ],
+    "price_range": "$$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54a8",
+    "id": "e62fe1c2-90cd-4562-9b66-360accc8f14f",
+    "name": "Falafel Wrap",
+    "description": "Crispy chickpea fritters with tahini, veggies in pita",
+    "image_url": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=800",
+    "cuisine": "Middle Eastern",
+    "meal_type": "lunch",
+    "tags": [
+      "vegetarian",
+      "wrap"
+    ],
+    "dietary_info": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54a9",
+    "id": "862e6bdf-a345-4bf7-84a5-50119bf79301",
+    "name": "Lobster Roll",
+    "description": "Fresh lobster meat with mayo in a buttered toasted bun",
+    "image_url": "https://images.unsplash.com/photo-1625671211456-0a07b2e38e7d?w=800",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "seafood",
+      "sandwich"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "shellfish",
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54aa",
+    "id": "b8321c77-c3dc-4a06-a8e9-80fdcaa7ba48",
+    "name": "Poke Bowl",
+    "description": "Hawaiian marinated raw fish over rice with fresh toppings",
+    "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800",
+    "cuisine": "Hawaiian",
+    "meal_type": "lunch",
+    "tags": [
+      "seafood",
+      "healthy",
+      "rice bowl"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "soy"
+    ],
+    "price_range": "$$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54ab",
+    "id": "954febbd-dbf9-4981-8bd2-288697c8c970",
+    "name": "Chicken Shawarma",
+    "description": "Spiced rotisserie chicken with garlic sauce and pickles",
+    "image_url": "https://images.unsplash.com/photo-1585238341710-4805b966b00e?w=800",
+    "cuisine": "Middle Eastern",
+    "meal_type": "dinner",
+    "tags": [
+      "grilled",
+      "wrap"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54ac",
+    "id": "7be8e392-d6fe-4fa4-824d-74d5939cad0c",
+    "name": "Banh Mi",
+    "description": "Vietnamese baguette with pork, pickled veggies, and cilantro",
+    "image_url": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?w=800",
+    "cuisine": "Vietnamese",
+    "meal_type": "lunch",
+    "tags": [
+      "sandwich",
+      "savory"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54ad",
+    "id": "8e7ddada-32ab-4cfa-a0eb-6cf0e0ba7aab",
+    "name": "Paella",
+    "description": "Spanish saffron rice with seafood, chicken, and vegetables",
+    "image_url": "https://images.unsplash.com/photo-1630752708689-02c8636b9141?w=800",
+    "cuisine": "Spanish",
+    "meal_type": "dinner",
+    "tags": [
+      "rice",
+      "seafood"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "shellfish"
+    ],
+    "price_range": "$$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54ae",
+    "id": "615d6e8c-7ac2-45c8-96bd-74c02cfc5981",
+    "name": "Beef Wellington",
+    "description": "Tender beef filet wrapped in puff pastry with mushroom duxelles",
+    "image_url": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=800",
+    "cuisine": "British",
+    "meal_type": "dinner",
+    "tags": [
+      "fancy",
+      "beef"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten",
+      "eggs"
+    ],
+    "price_range": "$$$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54af",
+    "id": "67a1fa01-c04f-4479-83ca-c0da5b34c307",
+    "name": "Carbonara",
+    "description": "Creamy Italian pasta with eggs, pancetta, and pecorino",
+    "image_url": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "pasta",
+      "creamy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten",
+      "eggs",
+      "dairy"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b0",
+    "id": "eedf17cc-7b9c-4b8b-a74c-f3cfd9404596",
+    "name": "Dim Sum Dumplings",
+    "description": "Steamed Chinese dumplings with pork and shrimp filling",
+    "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800",
+    "cuisine": "Chinese",
+    "meal_type": "appetizer",
+    "tags": [
+      "dumplings",
+      "steamed"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "shellfish",
+      "soy",
+      "gluten"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b1",
+    "id": "e645dc19-e7bc-47c6-b531-a0834826d724",
+    "name": "Moussaka",
+    "description": "Greek layered eggplant casserole with meat and b\u00e9chamel",
+    "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800",
+    "cuisine": "Greek",
+    "meal_type": "dinner",
+    "tags": [
+      "casserole",
+      "comfort food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b2",
+    "id": "7a30299b-efc2-40a4-948b-3ee1aff6e384",
+    "name": "Eggs Benedict",
+    "description": "Poached eggs on English muffin with Canadian bacon and hollandaise",
+    "image_url": "https://images.unsplash.com/photo-1608039829572-78524f79c3e0?w=800",
+    "cuisine": "American",
+    "meal_type": "breakfast",
+    "tags": [
+      "eggs",
+      "brunch"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "eggs",
+      "dairy",
+      "gluten"
+    ],
+    "price_range": "$$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b3",
+    "id": "c071d32e-81ae-41e5-81c4-398ba7512be4",
+    "name": "Tandoori Chicken",
+    "description": "Marinated chicken cooked in clay oven with yogurt and spices",
+    "image_url": "https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=800",
+    "cuisine": "Indian",
+    "meal_type": "dinner",
+    "tags": [
+      "grilled",
+      "spicy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "dairy"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b4",
+    "id": "7aa65b80-4537-47ab-b1de-d17243e45c5b",
+    "name": "Crab Cakes",
+    "description": "Pan-fried lump crab meat patties with remoulade sauce",
+    "image_url": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=800",
+    "cuisine": "American",
+    "meal_type": "appetizer",
+    "tags": [
+      "seafood",
+      "fried"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "shellfish",
+      "eggs",
+      "gluten"
+    ],
+    "price_range": "$$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b5",
+    "id": "c0dc5ae8-b317-4aea-ad12-0a7cff9ad57f",
+    "name": "Ramen",
+    "description": "Japanese noodle soup with rich broth, pork, and soft-boiled egg",
+    "image_url": "https://images.unsplash.com/photo-1557872943-16a5ac26437e?w=800",
+    "cuisine": "Japanese",
+    "meal_type": "dinner",
+    "tags": [
+      "noodles",
+      "soup",
+      "comfort food"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten",
+      "eggs",
+      "soy"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b6",
+    "id": "5812b94e-5ecc-4a9d-b0a2-bbf0fa0bbbf7",
+    "name": "Chicken Parmesan",
+    "description": "Breaded chicken cutlet with marinara and melted mozzarella",
+    "image_url": "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=800",
+    "cuisine": "Italian",
+    "meal_type": "dinner",
+    "tags": [
+      "fried",
+      "cheesy"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "eggs"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b7",
+    "id": "efcc87f7-ce58-4a60-98c0-b34561ba734e",
+    "name": "Pulled Pork Sandwich",
+    "description": "Slow-cooked BBQ pork with coleslaw on brioche bun",
+    "image_url": "https://images.unsplash.com/photo-1619221882133-ce0c95266ef6?w=800",
+    "cuisine": "American",
+    "meal_type": "lunch",
+    "tags": [
+      "BBQ",
+      "sandwich"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b8",
+    "id": "08286254-1dd5-437d-9f50-9e23d83db1e2",
+    "name": "Miso Soup",
+    "description": "Traditional Japanese soup with tofu, seaweed, and green onions",
+    "image_url": "https://images.unsplash.com/photo-1606490660249-05f4b15a53c2?w=800",
+    "cuisine": "Japanese",
+    "meal_type": "appetizer",
+    "tags": [
+      "soup",
+      "healthy"
+    ],
+    "dietary_info": [
+      "vegetarian",
+      "vegan"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "price_range": "$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54b9",
+    "id": "fde697d9-2f9b-4c0c-9d0c-5de8151838d1",
+    "name": "Fish and Chips",
+    "description": "Beer-battered fried fish with thick-cut fries and tartar sauce",
+    "image_url": "https://images.unsplash.com/photo-1579208570378-8c970854bc23?w=800",
+    "cuisine": "British",
+    "meal_type": "dinner",
+    "tags": [
+      "fried",
+      "seafood"
+    ],
+    "dietary_info": [],
+    "allergens": [
+      "gluten"
+    ],
+    "price_range": "$$"
+  },
+  {
+    "_id": "69249f0bd621dadcd16a54ba",
+    "id": "1c562eb1-6f0e-407e-a01f-953c678156ca",
+    "name": "Tiramisu",
+    "description": "Italian coffee-flavored dessert with mascarpone and cocoa",
+    "image_url": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800",
+    "cuisine": "Italian",
+    "meal_type": "dessert",
+    "tags": [
+      "sweet",
+      "coffee"
+    ],
+    "dietary_info": [
+      "vegetarian"
+    ],
+    "allergens": [
+      "dairy",
+      "eggs",
+      "gluten"
+    ],
+    "price_range": "$$"
+  }
+]
